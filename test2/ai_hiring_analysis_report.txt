@@ -1,0 +1,217 @@
+
+AI HIRING INTELLIGENCE REPORT
+==================================================
+Generated: 2025-10-07 13:22:12
+Total Candidates Analyzed: 1000
+
+
+EXECUTIVE SUMMARY
+==================================================
+
+📊 OVERVIEW:
+• Total Candidates Analyzed: 1000
+• Final Hire Decisions: 206 (20.6%)
+• Average Interview Score: 74.2/100
+• Average Practical Test Score: 70.4/100
+
+🏆 TOP PERFORMERS (Recommended for Key Roles):
+   1. Jeremy Miller - 96.0 score
+   2. Joseph Hernandez - 95.6 score
+   3. Joseph Bradley - 95.2 score
+
+
+📈 STAFFING GAPS:
+   • Machine Learning Engineer: Need 15 more (Current: 0)
+   • Data Analyst: Need 25 more (Current: 0)
+   • Data Science Manager: Need 5 more (Current: 0)
+
+
+🎯 IMMEDIATE ACTIONS RECOMMENDED:
+1. Contact top 3 performers for critical projects
+2. Fill high-priority position gaps
+3. Review 'MAYBE' candidates for additional screening
+4. Optimize interview process based on correlation analysis
+        
+
+
+DETAILED ANALYSIS
+==================================================
+
+Candidate Segmentation:
+• A+ (Elite): 935 candidates, 22.0% hire rate
+• A (Strong): 47 candidates, 0.0% hire rate
+• B (Average): 18 candidates, 0.0% hire rate
+• C (Weak): 0 candidates, 0.0% hire rate
+
+Performance Correlations:
+Top factors influencing hiring decisions:
+• interview_score: positive strong correlation (r=0.577)
+• final_practical_score: positive strong correlation (r=0.574)
+• behavioral_score: positive strong correlation (r=0.563)
+
+
+Hiring Patterns:
+• Experience gap: Hired candidates have 0.8 more years experience
+• Salary expectations: Hired candidates expect $142,592 more
+• Advanced ML skills: 93.7% hired vs 66.4% rejected
+
+Predictive Insights:
+Top predictive features:
+• final_practical_score: 0.227
+• behavioral_score: 0.216
+• current_salary_usd: 0.170
+
+Diversity Metrics:
+• Female: 110/521 hired (21.1%)
+• Male: 96/479 hired (20.0%)
+• Average age of hires: 33.5 years
+
+Cost Analysis:
+• Total hiring offers: 206
+• Average offer salary: $328,351
+• Estimated annual payroll: $67,640,254
+• Salary range: $145,909 - $561,649
+
+        
+
+SPECIFIC HIRING RECOMMENDATIONS
+==================================================
+
+🎯 TOP CANDIDATES TO HIRE IMMEDIATELY:
+
+1. Jeremy Miller (C100759)
+   • Performance Score: 96.0/100
+   • Position: Senior Data Scientist
+   • Experience: 10 years
+   • Interview: 94/100
+   • Practical: 96/100
+   • Key Skills: TensorFlow; MLOps; Kubernetes; Airflow; Docker; Pandas; Python; SQL; Scikit-Learn...
+   • Recommended For: Lead roles in Senior Data Scientist projects
+
+2. Joseph Hernandez (C100377)
+   • Performance Score: 95.6/100
+   • Position: Senior Data Scientist
+   • Experience: 16 years
+   • Interview: 95/100
+   • Practical: 94/100
+   • Key Skills: Kubernetes; Airflow; PyTorch; Spark; Docker; Pandas; Python; AWS; SQL...
+   • Recommended For: Lead roles in Senior Data Scientist projects
+
+3. Joseph Bradley (C100538)
+   • Performance Score: 95.2/100
+   • Position: Senior Data Scientist
+   • Experience: 18 years
+   • Interview: 92/100
+   • Practical: 96/100
+   • Key Skills: Deep Learning; Kubernetes; Spark; TensorFlow; XGBoost; Pandas; AWS; Docker; SQL...
+   • Recommended For: Lead roles in Senior Data Scientist projects
+
+4. John Giles (C100669)
+   • Performance Score: 95.2/100
+   • Position: Senior Data Scientist
+   • Experience: 16 years
+   • Interview: 92/100
+   • Practical: 96/100
+   • Key Skills: TensorFlow; MLOps; PyTorch; Spark; Docker; Pandas; Python; Scikit-Learn; XGBoost...
+   • Recommended For: Lead roles in Senior Data Scientist projects
+
+5. April Finley (C100177)
+   • Performance Score: 95.2/100
+   • Position: Senior Data Scientist
+   • Experience: 21 years
+   • Interview: 93/100
+   • Practical: 95/100
+   • Key Skills: Airflow; TensorFlow; Deep Learning; Kubernetes; Pandas; Docker; Scikit-Learn; Python; AWS...
+   • Recommended For: Lead roles in Senior Data Scientist projects
+
+📊 POSITIONS NEEDING ATTENTION:
+
+• Machine Learning Engineer:
+  - Current: 0 | Target: 15 | Gap: 15
+  - Priority: HIGH
+  - Action: URGENT - Recruit immediately
+
+• Data Analyst:
+  - Current: 0 | Target: 25 | Gap: 25
+  - Priority: HIGH
+  - Action: URGENT - Recruit immediately
+
+• Data Science Manager:
+  - Current: 0 | Target: 5 | Gap: 5
+  - Priority: MEDIUM
+  - Action: Plan recruitment
+
+• AI Research Scientist:
+  - Current: 0 | Target: 5 | Gap: 5
+  - Priority: MEDIUM
+  - Action: Plan recruitment
+
+STRATEGIC RECOMMENDATIONS
+==================================================
+1. TALENT ACQUISITION:
+   • Focus on Machine Learning Engineer, Data Analyst, Data Science Manager
+   • Target candidates with >80% practical test scores
+   • Prioritize diversity in hiring funnel
+
+2. PROCESS OPTIMIZATION:
+   • Reduce time-to-hire for top performers
+   • Implement technical assessments for all roles
+   • Standardize interview scoring
+
+3. RETENTION STRATEGY:
+   • Develop career paths for top performers
+   • Implement mentorship programs
+   • Regular performance reviews
+
+NEXT STEPS
+==================================================
+• Contact top 3 candidates within 48 hours
+• Schedule follow-up interviews for "MAYBE" candidates  
+• Review salary bands for competitive offers
+• Implement onboarding plan for new hires
+• Monitor diversity metrics monthly
+
+📞 CONTACT LIST FOR IMMEDIATE ACTION:
+
+1. Jeremy Miller
+   • Email: williamsdonald@example.com
+   • Position: Senior Data Scientist
+   • Phone: (934)947-3057
+   • Status: Ready for offer
+   • Suggested Offer: $348380.0
+
+2. Joseph Hernandez
+   • Email: michaelbuckley@example.org
+   • Position: Senior Data Scientist
+   • Phone: 2732465495
+   • Status: Ready for offer
+   • Suggested Offer: $443793.0
+
+3. Joseph Bradley
+   • Email: mmoore@example.com
+   • Position: Senior Data Scientist
+   • Phone: 3839868889
+   • Status: Ready for offer
+   • Suggested Offer: $482930.0
+
+4. John Giles
+   • Email: robertevans@example.com
+   • Position: Senior Data Scientist
+   • Phone: 4308880817
+   • Status: Ready for offer
+   • Suggested Offer: $447492.0
+
+5. April Finley
+   • Email: imartinez@example.com
+   • Position: Senior Data Scientist
+   • Phone: 246-801-5851x74328
+   • Status: Ready for offer
+   • Suggested Offer: $520495.0
+
+📁 Output files:
+   - ai_hiring_analysis_report.txt (this file)
+   - hiring_analysis_visualizations.png
+   - specific_recommendations.csv (detailed candidate list)
+
+Generated: 2025-10-07 13:22:12
+        

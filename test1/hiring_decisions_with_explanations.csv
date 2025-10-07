@@ -1,0 +1,1876 @@
+candidate_id,name,headline,years_experience,hire_recommendation,technical_score,behavioral_score,practical_score,cultural_fit,overall_score,skill_count,certifications,detailed_rationale
+C100010,N/A,Machine Learning Engineer,0.0,Consider,74.3,86.8,52.4,5.8,69.2,6,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (74.3)
+• ✅ Solid behavioral skills (86.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 69.2** - Borderline candidate requiring deeper evaluation"
+C100014,N/A,Machine Learning Engineer,5.1,Reject,100.0,70.1,35.0,6.9,69.9,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 35.0 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 100.0 | Behavioral: 70.1 | Practical: 35.0 | Fit: 6.9/10"
+C100020,N/A,Machine Learning Engineer,2.1,Reject,64.4,71.2,59.2,7.4,65.5,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 59.2 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 64.4 | Behavioral: 71.2 | Practical: 59.2 | Fit: 7.4/10"
+C100025,N/A,Data Scientist,7.6,Consider,81.4,79.6,61.6,6.6,73.5,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Practical skills (61.6) need development
+• ✅ Good technical foundation (81.4)
+• ✅ Solid behavioral skills (79.6)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 73.5** - Borderline candidate requiring deeper evaluation"
+C100031,N/A,Data Scientist,0.0,Consider,64.7,73.3,67.7,4.8,66.1,7,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.7) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (73.3)
+• ✅ Adequate practical ability (67.7)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 66.1** - Borderline candidate requiring deeper evaluation"
+C100034,N/A,Machine Learning Engineer,2.9,Reject,86.0,75.6,28.5,8.3,65.8,6,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 28.5 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 86.0 | Behavioral: 75.6 | Practical: 28.5 | Fit: 8.3/10"
+C100038,N/A,Data Scientist,11.2,Reject,99.9,71.9,35.3,7.1,70.6,5,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 35.3 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 99.9 | Behavioral: 71.9 | Practical: 35.3 | Fit: 7.1/10"
+C100041,N/A,Machine Learning Engineer,7.2,Consider,84.2,62.0,73.7,6.6,73.7,5,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (62.0) shows some collaboration concerns
+• ✅ Good technical foundation (84.2)
+• ✅ Adequate practical ability (73.7)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 73.7** - Borderline candidate requiring deeper evaluation"
+C100042,N/A,Machine Learning Engineer,1.9,Hire,92.2,70.9,65.0,8.0,77.5,7,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Good team player
+✅ Competent hands-on skills
+✅ Perfect cultural alignment
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical test score of 92.2 demonstrates strong ML/DS fundamentals
+• Behavioral assessment of 70.9 indicates strong interpersonal skills
+• Practical score of 65.0 shows ability to deliver
+• Cultural fit rating of 8.0/10 indicates excellent team match
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 92.2 | Behavioral: 70.9 | Practical: 65.0 | Fit: 8.0/10
+**Overall Score: 77.5** - Strong candidate recommended for offer"
+C100050,N/A,Machine Learning Engineer,6.7,Reject,62.3,60.2,64.3,6.6,62.7,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 62.7 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 62.3 | Behavioral: 60.2 | Practical: 64.3 | Fit: 6.6/10"
+C100058,N/A,Machine Learning Engineer,6.2,Consider,100.0,58.0,29.9,6.0,64.5,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (100.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 64.5** - Borderline candidate requiring deeper evaluation"
+C100062,N/A,Machine Learning Engineer,4.7,Reject,64.9,65.5,68.4,5.7,65.3,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 65.3 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 64.9 | Behavioral: 65.5 | Practical: 68.4 | Fit: 5.7/10"
+C100065,N/A,Machine Learning Engineer,2.9,Reject,80.5,67.8,60.3,10.0,73.2,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 73.2 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 80.5 | Behavioral: 67.8 | Practical: 60.3 | Fit: 10.0/10"
+C100068,N/A,Data Scientist,3.2,Hire,100.0,73.8,25.1,6.3,67.3,6,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Good team player
+✅ Solid professional background
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical test score of 100.0 demonstrates strong ML/DS fundamentals
+• Behavioral assessment of 73.8 indicates strong interpersonal skills
+• 3.2 years experience with proven track record
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 100.0 | Behavioral: 73.8 | Practical: 25.1 | Fit: 6.3/10
+**Overall Score: 67.3** - Strong candidate recommended for offer"
+C100071,N/A,Data Scientist,7.3,Reject,63.3,87.0,73.7,6.9,72.9,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 72.9 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 63.3 | Behavioral: 87.0 | Practical: 73.7 | Fit: 6.9/10"
+C100078,N/A,Data Scientist,0.0,Reject,65.5,57.9,29.6,5.3,51.6,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Behavioral assessment score of 57.9 indicates challenges in collaboration
+• Practical test score of 29.6 demonstrates insufficient hands-on skills
+• With 0.0 years experience and overall score of 51.6, candidate needs more development
+
+**Score Summary:** Technical: 65.5 | Behavioral: 57.9 | Practical: 29.6 | Fit: 5.3/10"
+C100080,N/A,Data Scientist,6.5,Reject,79.3,75.3,61.2,8.4,73.3,8,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 73.3 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 79.3 | Behavioral: 75.3 | Practical: 61.2 | Fit: 8.4/10"
+C100081,N/A,Data Scientist,2.8,Reject,67.1,57.9,63.3,7.9,64.8,4,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Behavioral assessment score of 57.9 indicates challenges in collaboration
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 67.1 | Behavioral: 57.9 | Practical: 63.3 | Fit: 7.9/10"
+C100085,N/A,Data Scientist,5.3,Consider,73.1,72.3,61.0,5.9,67.9,8,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Practical skills (61.0) need development
+• ✅ Good technical foundation (73.1)
+• ✅ Solid behavioral skills (72.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.9** - Borderline candidate requiring deeper evaluation"
+C100086,N/A,Data Scientist,2.1,Hire,57.3,62.8,69.9,5.5,62.2,5,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Competent hands-on skills
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Practical score of 69.9 shows ability to deliver
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 57.3 | Behavioral: 62.8 | Practical: 69.9 | Fit: 5.5/10
+**Overall Score: 62.2** - Strong candidate recommended for offer"
+C100099,N/A,Data Scientist,9.0,Reject,78.0,76.7,35.4,7.9,65.0,5,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 35.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 78.0 | Behavioral: 76.7 | Practical: 35.4 | Fit: 7.9/10"
+C100113,N/A,Machine Learning Engineer,6.7,Reject,100.0,74.0,31.0,6.3,69.1,4,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 31.0 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 100.0 | Behavioral: 74.0 | Practical: 31.0 | Fit: 6.3/10"
+C100114,N/A,Machine Learning Engineer,5.9,Reject,74.9,71.8,32.5,9.6,63.5,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 32.5 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 74.9 | Behavioral: 71.8 | Practical: 32.5 | Fit: 9.6/10"
+C100115,N/A,Machine Learning Engineer,4.6,Reject,86.6,61.8,60.8,4.5,68.5,7,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Cultural fit concerns
+
+**Detailed Assessment:**
+• Cultural fit rating of 4.5/10 suggests misalignment with team values
+
+**Score Summary:** Technical: 86.6 | Behavioral: 61.8 | Practical: 60.8 | Fit: 4.5/10"
+C100122,N/A,Data Scientist,11.1,Reject,89.8,71.3,77.5,8.1,80.6,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 80.6 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 89.8 | Behavioral: 71.3 | Practical: 77.5 | Fit: 8.1/10"
+C100135,N/A,Machine Learning Engineer,2.3,Consider,57.8,89.5,54.5,6.0,65.0,8,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Solid behavioral skills (89.5)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 65.0** - Borderline candidate requiring deeper evaluation"
+C100136,N/A,Machine Learning Engineer,7.4,Reject,100.0,60.1,74.2,8.0,80.3,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 100.0 | Behavioral: 60.1 | Practical: 74.2 | Fit: 8.0/10"
+C100138,N/A,Machine Learning Engineer,0.1,Reject,63.6,77.7,23.5,6.4,55.1,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Practical test score of 23.5 demonstrates insufficient hands-on skills
+• With 0.1 years experience and overall score of 55.1, candidate needs more development
+
+**Score Summary:** Technical: 63.6 | Behavioral: 77.7 | Practical: 23.5 | Fit: 6.4/10"
+C100140,N/A,Machine Learning Engineer,0.0,Hire,69.3,77.6,51.1,7.8,66.8,8,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Good team player
+✅ Good cultural fit
+✅ Diverse technical skillset
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Behavioral assessment of 77.6 indicates strong interpersonal skills
+• Cultural fit of 7.8/10 suggests smooth integration
+• Proficient in 8 relevant DS/ML technologies
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 69.3 | Behavioral: 77.6 | Practical: 51.1 | Fit: 7.8/10
+**Overall Score: 66.8** - Strong candidate recommended for offer"
+C100144,N/A,Data Scientist,0.2,Consider,100.0,71.9,23.9,7.1,67.2,7,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (100.0)
+• ✅ Solid behavioral skills (71.9)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.2** - Borderline candidate requiring deeper evaluation"
+C100146,N/A,Data Scientist,4.5,Hire,84.7,71.7,71.2,9.1,78.0,6,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Good team player
+✅ Competent hands-on skills
+✅ Perfect cultural alignment
+✅ Solid professional background
+
+**Detailed Assessment:**
+• Technical score of 84.7 meets our standards
+• Behavioral assessment of 71.7 indicates strong interpersonal skills
+• Practical score of 71.2 shows ability to deliver
+• Cultural fit rating of 9.1/10 indicates excellent team match
+• 4.5 years experience with proven track record
+
+**Score Summary:** Technical: 84.7 | Behavioral: 71.7 | Practical: 71.2 | Fit: 9.1/10
+**Overall Score: 78.0** - Strong candidate recommended for offer"
+C100147,N/A,Machine Learning Engineer,4.5,Reject,79.7,77.3,69.6,7.7,75.8,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 75.8 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 79.7 | Behavioral: 77.3 | Practical: 69.6 | Fit: 7.7/10"
+C100150,N/A,Data Scientist,5.0,Consider,80.0,76.4,55.2,8.4,72.1,8,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (80.0)
+• ✅ Solid behavioral skills (76.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 72.1** - Borderline candidate requiring deeper evaluation"
+C100163,N/A,Machine Learning Engineer,9.8,Hire,88.0,72.1,35.4,8.0,67.4,8,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Good team player
+✅ Perfect cultural alignment
+✅ Substantial relevant experience
+✅ Diverse technical skillset
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical test score of 88.0 demonstrates strong ML/DS fundamentals
+• Behavioral assessment of 72.1 indicates strong interpersonal skills
+• Cultural fit rating of 8.0/10 indicates excellent team match
+• 9.8 years experience brings valuable expertise
+• Proficient in 8 relevant DS/ML technologies
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 88.0 | Behavioral: 72.1 | Practical: 35.4 | Fit: 8.0/10
+**Overall Score: 67.4** - Strong candidate recommended for offer"
+C100174,N/A,Machine Learning Engineer,6.2,Reject,76.1,79.9,27.1,7.4,62.1,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 27.1 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 76.1 | Behavioral: 79.9 | Practical: 27.1 | Fit: 7.4/10"
+C100178,N/A,Machine Learning Engineer,2.2,Consider,63.0,73.2,25.8,7.5,55.6,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (63.0) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (73.2)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 55.6** - Borderline candidate requiring deeper evaluation"
+C100198,N/A,Data Scientist,9.9,Hire,92.1,64.6,35.8,6.1,65.2,7,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Technical test score of 92.1 demonstrates strong ML/DS fundamentals
+• 9.9 years experience brings valuable expertise
+
+**Score Summary:** Technical: 92.1 | Behavioral: 64.6 | Practical: 35.8 | Fit: 6.1/10
+**Overall Score: 65.2** - Strong candidate recommended for offer"
+C100200,N/A,Data Scientist,0.0,Reject,71.4,70.4,51.6,7.3,65.4,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 51.6 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 71.4 | Behavioral: 70.4 | Practical: 51.6 | Fit: 7.3/10"
+C100201,N/A,Machine Learning Engineer,3.5,Hire,68.5,56.9,69.1,4.6,63.5,8,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Competent hands-on skills
+✅ Solid professional background
+✅ Diverse technical skillset
+
+**Detailed Assessment:**
+• Practical score of 69.1 shows ability to deliver
+• 3.5 years experience with proven track record
+• Proficient in 8 relevant DS/ML technologies
+
+**Score Summary:** Technical: 68.5 | Behavioral: 56.9 | Practical: 69.1 | Fit: 4.6/10
+**Overall Score: 63.5** - Strong candidate recommended for offer"
+C100202,N/A,Data Scientist,6.1,Consider,92.9,67.2,74.2,9.4,81.0,6,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (67.2) shows some collaboration concerns
+• ✅ Good technical foundation (92.9)
+• ✅ Adequate practical ability (74.2)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 81.0** - Borderline candidate requiring deeper evaluation"
+C100203,N/A,Data Scientist,3.6,Reject,51.4,64.8,27.9,5.5,48.1,8,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Weak technical fundamentals
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Technical test score of 51.4 is below minimum threshold (60)
+• Practical test score of 27.9 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 51.4 | Behavioral: 64.8 | Practical: 27.9 | Fit: 5.5/10"
+C100209,N/A,Data Scientist,8.7,Consider,99.8,83.3,30.9,6.4,71.4,4,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (99.8)
+• ✅ Solid behavioral skills (83.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 71.4** - Borderline candidate requiring deeper evaluation"
+C100210,N/A,Machine Learning Engineer,3.8,Reject,87.0,85.1,57.9,6.2,75.3,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 57.9 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 87.0 | Behavioral: 85.1 | Practical: 57.9 | Fit: 6.2/10"
+C100215,N/A,Data Scientist,4.0,Consider,54.2,79.5,65.4,7.4,65.9,5,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Solid behavioral skills (79.5)
+• ✅ Adequate practical ability (65.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 65.9** - Borderline candidate requiring deeper evaluation"
+C100218,N/A,Machine Learning Engineer,3.4,Reject,72.4,75.8,27.9,8.7,61.4,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 27.9 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 72.4 | Behavioral: 75.8 | Practical: 27.9 | Fit: 8.7/10"
+C100220,N/A,Machine Learning Engineer,14.5,Reject,100.0,71.5,70.0,7.8,81.7,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 81.7 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 100.0 | Behavioral: 71.5 | Practical: 70.0 | Fit: 7.8/10"
+C100229,N/A,Machine Learning Engineer,1.9,Reject,57.6,63.8,27.1,8.3,52.5,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Weak technical fundamentals
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Technical test score of 57.6 is below minimum threshold (60)
+• Practical test score of 27.1 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 57.6 | Behavioral: 63.8 | Practical: 27.1 | Fit: 8.3/10"
+C100230,N/A,Data Scientist,5.1,Reject,78.6,75.9,58.3,7.4,71.4,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 58.3 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 78.6 | Behavioral: 75.9 | Practical: 58.3 | Fit: 7.4/10"
+C100232,N/A,Data Scientist,8.4,Reject,85.0,67.5,75.1,7.5,76.7,6,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 76.7 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 85.0 | Behavioral: 67.5 | Practical: 75.1 | Fit: 7.5/10"
+C100240,N/A,Data Scientist,5.3,Reject,94.3,87.8,56.3,5.8,77.6,6,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 56.3 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 94.3 | Behavioral: 87.8 | Practical: 56.3 | Fit: 5.8/10"
+C100247,N/A,Data Scientist,9.0,Hire,65.6,82.1,68.5,8.2,72.2,7,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Outstanding communication and collaboration
+✅ Competent hands-on skills
+✅ Perfect cultural alignment
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Behavioral score of 82.1 shows excellent soft skills
+• Practical score of 68.5 shows ability to deliver
+• Cultural fit rating of 8.2/10 indicates excellent team match
+• 9.0 years experience brings valuable expertise
+
+**Score Summary:** Technical: 65.6 | Behavioral: 82.1 | Practical: 68.5 | Fit: 8.2/10
+**Overall Score: 72.2** - Strong candidate recommended for offer"
+C100256,N/A,Machine Learning Engineer,9.0,Hire,70.0,82.5,75.6,6.4,74.2,8,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Competent hands-on skills
+✅ Substantial relevant experience
+✅ Diverse technical skillset
+
+**Detailed Assessment:**
+• Technical score of 70.0 meets our standards
+• Behavioral score of 82.5 shows excellent soft skills
+• Practical score of 75.6 shows ability to deliver
+• 9.0 years experience brings valuable expertise
+• Proficient in 8 relevant DS/ML technologies
+
+**Score Summary:** Technical: 70.0 | Behavioral: 82.5 | Practical: 75.6 | Fit: 6.4/10
+**Overall Score: 74.2** - Strong candidate recommended for offer"
+C100257,N/A,Data Scientist,10.9,Reject,99.1,70.2,76.1,8.3,83.4,6,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 83.4 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 99.1 | Behavioral: 70.2 | Practical: 76.1 | Fit: 8.3/10"
+C100258,N/A,Data Scientist,10.2,Reject,96.4,78.7,34.3,8.3,72.0,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 34.3 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 96.4 | Behavioral: 78.7 | Practical: 34.3 | Fit: 8.3/10"
+C100259,N/A,Data Scientist,2.7,Hire,83.7,80.5,22.4,6.9,63.0,8,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Good cultural fit
+✅ Diverse technical skillset
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 83.7 meets our standards
+• Behavioral score of 80.5 shows excellent soft skills
+• Cultural fit of 6.9/10 suggests smooth integration
+• Proficient in 8 relevant DS/ML technologies
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 83.7 | Behavioral: 80.5 | Practical: 22.4 | Fit: 6.9/10
+**Overall Score: 63.0** - Strong candidate recommended for offer"
+C100260,N/A,Data Scientist,3.4,Reject,68.9,79.0,56.4,7.7,68.5,7,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 56.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 68.9 | Behavioral: 79.0 | Practical: 56.4 | Fit: 7.7/10"
+C100265,N/A,Data Scientist,3.3,Reject,80.7,71.5,57.2,5.9,69.2,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 57.2 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 80.7 | Behavioral: 71.5 | Practical: 57.2 | Fit: 5.9/10"
+C100273,N/A,Machine Learning Engineer,2.6,Reject,81.2,76.7,28.7,8.1,64.3,8,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 28.7 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 81.2 | Behavioral: 76.7 | Practical: 28.7 | Fit: 8.1/10"
+C100275,N/A,Data Scientist,5.5,Consider,78.2,86.5,58.7,8.0,74.6,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (78.2)
+• ✅ Solid behavioral skills (86.5)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 74.6** - Borderline candidate requiring deeper evaluation"
+C100277,N/A,Data Scientist,4.6,Consider,79.0,65.1,65.5,9.2,72.8,6,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (65.1) shows some collaboration concerns
+• ✅ Good technical foundation (79.0)
+• ✅ Adequate practical ability (65.5)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 72.8** - Borderline candidate requiring deeper evaluation"
+C100278,N/A,Data Scientist,7.1,Reject,74.3,100.0,28.3,5.0,64.5,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 28.3 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 74.3 | Behavioral: 100.0 | Practical: 28.3 | Fit: 5.0/10"
+C100282,N/A,Data Scientist,4.7,Reject,84.6,58.2,76.3,8.5,75.5,6,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+
+**Detailed Assessment:**
+• Behavioral assessment score of 58.2 indicates challenges in collaboration
+
+**Score Summary:** Technical: 84.6 | Behavioral: 58.2 | Practical: 76.3 | Fit: 8.5/10"
+C100283,N/A,Machine Learning Engineer,0.0,Hire,38.4,72.0,20.8,8.4,46.1,5,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Good team player
+✅ Perfect cultural alignment
+
+**Detailed Assessment:**
+• Behavioral assessment of 72.0 indicates strong interpersonal skills
+• Cultural fit rating of 8.4/10 indicates excellent team match
+
+**Score Summary:** Technical: 38.4 | Behavioral: 72.0 | Practical: 20.8 | Fit: 8.4/10
+**Overall Score: 46.1** - Strong candidate recommended for offer"
+C100287,N/A,Data Scientist,8.5,Reject,64.5,78.2,72.2,5.2,69.0,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 69.0 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 64.5 | Behavioral: 78.2 | Practical: 72.2 | Fit: 5.2/10"
+C100295,N/A,Data Scientist,3.4,Hire,85.9,78.1,58.0,6.6,73.6,8,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Good team player
+✅ Good cultural fit
+✅ Solid professional background
+✅ Diverse technical skillset
+
+**Detailed Assessment:**
+• Technical test score of 85.9 demonstrates strong ML/DS fundamentals
+• Behavioral assessment of 78.1 indicates strong interpersonal skills
+• Cultural fit of 6.6/10 suggests smooth integration
+• 3.4 years experience with proven track record
+• Proficient in 8 relevant DS/ML technologies
+
+**Score Summary:** Technical: 85.9 | Behavioral: 78.1 | Practical: 58.0 | Fit: 6.6/10
+**Overall Score: 73.6** - Strong candidate recommended for offer"
+C100321,N/A,Data Scientist,1.7,Consider,83.9,86.7,60.8,6.7,76.0,5,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Practical skills (60.8) need development
+• ✅ Good technical foundation (83.9)
+• ✅ Solid behavioral skills (86.7)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 76.0** - Borderline candidate requiring deeper evaluation"
+C100325,N/A,Data Scientist,1.9,Reject,67.5,61.4,57.4,6.6,62.8,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 57.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 67.5 | Behavioral: 61.4 | Practical: 57.4 | Fit: 6.6/10"
+C100327,N/A,Data Scientist,7.4,Reject,100.0,63.5,73.7,7.3,80.3,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 80.3 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 100.0 | Behavioral: 63.5 | Practical: 73.7 | Fit: 7.3/10"
+C100333,N/A,Machine Learning Engineer,0.0,Reject,72.3,76.5,16.0,7.1,56.3,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Practical test score of 16.0 demonstrates insufficient hands-on skills
+• With 0.0 years experience and overall score of 56.3, candidate needs more development
+
+**Score Summary:** Technical: 72.3 | Behavioral: 76.5 | Practical: 16.0 | Fit: 7.1/10"
+C100336,N/A,Machine Learning Engineer,0.0,Consider,59.7,66.4,62.8,5.2,61.5,5,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (66.4) shows some collaboration concerns
+• ⚠️ Practical skills (62.8) need development
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 61.5** - Borderline candidate requiring deeper evaluation"
+C100347,N/A,Machine Learning Engineer,1.5,Reject,84.7,77.2,63.3,6.5,74.4,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 74.4 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 84.7 | Behavioral: 77.2 | Practical: 63.3 | Fit: 6.5/10"
+C100349,N/A,Machine Learning Engineer,5.1,Consider,82.9,84.8,27.6,6.0,64.5,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (82.9)
+• ✅ Solid behavioral skills (84.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 64.5** - Borderline candidate requiring deeper evaluation"
+C100357,N/A,Machine Learning Engineer,0.0,Reject,66.0,69.9,68.6,6.6,67.8,5,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 67.8 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 66.0 | Behavioral: 69.9 | Practical: 68.6 | Fit: 6.6/10"
+C100359,N/A,Machine Learning Engineer,0.8,Reject,75.7,62.6,28.5,5.5,56.2,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Practical test score of 28.5 demonstrates insufficient hands-on skills
+• With 0.8 years experience and overall score of 56.2, candidate needs more development
+
+**Score Summary:** Technical: 75.7 | Behavioral: 62.6 | Practical: 28.5 | Fit: 5.5/10"
+C100368,N/A,Machine Learning Engineer,10.3,Reject,81.9,93.7,39.6,7.3,71.3,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 39.6 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 81.9 | Behavioral: 93.7 | Practical: 39.6 | Fit: 7.3/10"
+C100373,N/A,Data Scientist,0.0,Reject,73.0,85.8,25.5,8.7,63.3,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Practical test score of 25.5 demonstrates insufficient hands-on skills
+• With 0.0 years experience and overall score of 63.3, candidate needs more development
+
+**Score Summary:** Technical: 73.0 | Behavioral: 85.8 | Practical: 25.5 | Fit: 8.7/10"
+C100374,N/A,Machine Learning Engineer,8.8,Consider,80.2,73.4,30.9,8.0,63.7,5,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (80.2)
+• ✅ Solid behavioral skills (73.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 63.7** - Borderline candidate requiring deeper evaluation"
+C100380,N/A,Data Scientist,2.8,Hire,98.8,80.2,56.2,6.7,78.2,5,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Outstanding communication and collaboration
+✅ Good cultural fit
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical test score of 98.8 demonstrates strong ML/DS fundamentals
+• Behavioral score of 80.2 shows excellent soft skills
+• Cultural fit of 6.7/10 suggests smooth integration
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 98.8 | Behavioral: 80.2 | Practical: 56.2 | Fit: 6.7/10
+**Overall Score: 78.2** - Strong candidate recommended for offer"
+C100381,N/A,Machine Learning Engineer,8.3,Consider,87.1,72.5,75.0,4.9,76.0,4,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (87.1)
+• ✅ Solid behavioral skills (72.5)
+• ✅ Adequate practical ability (75.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 76.0** - Borderline candidate requiring deeper evaluation"
+C100382,N/A,Machine Learning Engineer,4.3,Hire,72.2,84.2,63.6,9.6,75.0,5,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Perfect cultural alignment
+✅ Solid professional background
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 72.2 meets our standards
+• Behavioral score of 84.2 shows excellent soft skills
+• Cultural fit rating of 9.6/10 indicates excellent team match
+• 4.3 years experience with proven track record
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 72.2 | Behavioral: 84.2 | Practical: 63.6 | Fit: 9.6/10
+**Overall Score: 75.0** - Strong candidate recommended for offer"
+C100388,N/A,Machine Learning Engineer,4.7,Consider,92.3,74.2,33.8,6.6,67.6,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (92.3)
+• ✅ Solid behavioral skills (74.2)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.6** - Borderline candidate requiring deeper evaluation"
+C100403,N/A,Machine Learning Engineer,7.3,Consider,82.9,75.1,34.1,9.0,67.0,7,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (82.9)
+• ✅ Solid behavioral skills (75.1)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.0** - Borderline candidate requiring deeper evaluation"
+C100404,N/A,Machine Learning Engineer,4.6,Reject,63.4,74.8,29.0,8.5,58.1,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 29.0 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 63.4 | Behavioral: 74.8 | Practical: 29.0 | Fit: 8.5/10"
+C100406,N/A,Data Scientist,7.9,Consider,87.5,79.9,73.0,6.3,78.8,7,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (87.5)
+• ✅ Solid behavioral skills (79.9)
+• ✅ Adequate practical ability (73.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 78.8** - Borderline candidate requiring deeper evaluation"
+C100411,N/A,Data Scientist,0.0,Reject,68.2,68.7,65.5,5.2,65.9,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 68.2 | Behavioral: 68.7 | Practical: 65.5 | Fit: 5.2/10"
+C100417,N/A,Data Scientist,2.4,Consider,60.7,76.9,66.3,7.7,68.1,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (60.7) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (76.9)
+• ✅ Adequate practical ability (66.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 68.1** - Borderline candidate requiring deeper evaluation"
+C100418,N/A,Machine Learning Engineer,2.8,Consider,67.1,81.8,30.0,9.4,62.3,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (67.1) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (81.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 62.3** - Borderline candidate requiring deeper evaluation"
+C100429,N/A,Machine Learning Engineer,3.2,Reject,82.6,63.7,26.0,7.9,60.5,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 26.0 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 82.6 | Behavioral: 63.7 | Practical: 26.0 | Fit: 7.9/10"
+C100434,N/A,Machine Learning Engineer,2.7,Reject,71.6,88.4,27.1,5.7,61.0,8,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 27.1 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 71.6 | Behavioral: 88.4 | Practical: 27.1 | Fit: 5.7/10"
+C100444,N/A,Data Scientist,2.3,Reject,75.6,83.4,39.9,5.4,64.7,6,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 39.9 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 75.6 | Behavioral: 83.4 | Practical: 39.9 | Fit: 5.4/10"
+C100446,N/A,Machine Learning Engineer,4.7,Consider,70.1,85.5,70.4,6.9,73.9,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (70.1)
+• ✅ Solid behavioral skills (85.5)
+• ✅ Adequate practical ability (70.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 73.9** - Borderline candidate requiring deeper evaluation"
+C100449,N/A,Data Scientist,5.5,Reject,78.1,72.0,30.2,8.9,63.3,4,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 30.2 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 78.1 | Behavioral: 72.0 | Practical: 30.2 | Fit: 8.9/10"
+C100451,N/A,Data Scientist,5.7,Reject,82.4,64.5,72.5,6.7,73.4,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 73.4 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 82.4 | Behavioral: 64.5 | Practical: 72.5 | Fit: 6.7/10"
+C100456,N/A,Machine Learning Engineer,5.7,Hire,84.6,84.8,69.3,3.4,75.0,7,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Competent hands-on skills
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Technical score of 84.6 meets our standards
+• Behavioral score of 84.8 shows excellent soft skills
+• Practical score of 69.3 shows ability to deliver
+• 5.7 years experience brings valuable expertise
+
+**Score Summary:** Technical: 84.6 | Behavioral: 84.8 | Practical: 69.3 | Fit: 3.4/10
+**Overall Score: 75.0** - Strong candidate recommended for offer"
+C100459,N/A,Machine Learning Engineer,4.6,Consider,50.5,80.4,25.1,8.8,54.1,4,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Solid behavioral skills (80.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 54.1** - Borderline candidate requiring deeper evaluation"
+C100466,N/A,Data Scientist,5.1,Hire,87.5,77.1,69.5,4.8,75.5,4,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Good team player
+✅ Competent hands-on skills
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Technical test score of 87.5 demonstrates strong ML/DS fundamentals
+• Behavioral assessment of 77.1 indicates strong interpersonal skills
+• Practical score of 69.5 shows ability to deliver
+• 5.1 years experience brings valuable expertise
+
+**Score Summary:** Technical: 87.5 | Behavioral: 77.1 | Practical: 69.5 | Fit: 4.8/10
+**Overall Score: 75.5** - Strong candidate recommended for offer"
+C100468,N/A,Data Scientist,0.0,Reject,49.1,76.9,27.2,6.4,51.0,4,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Weak technical fundamentals
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Technical test score of 49.1 is below minimum threshold (60)
+• Practical test score of 27.2 demonstrates insufficient hands-on skills
+• With 0.0 years experience and overall score of 51.0, candidate needs more development
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 49.1 | Behavioral: 76.9 | Practical: 27.2 | Fit: 6.4/10"
+C100476,N/A,Machine Learning Engineer,4.9,Reject,87.6,48.3,67.4,7.4,70.4,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+
+**Detailed Assessment:**
+• Behavioral assessment score of 48.3 indicates challenges in collaboration
+
+**Score Summary:** Technical: 87.6 | Behavioral: 48.3 | Practical: 67.4 | Fit: 7.4/10"
+C100477,N/A,Machine Learning Engineer,5.0,Reject,72.0,74.0,67.8,6.4,70.4,4,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 72.0 | Behavioral: 74.0 | Practical: 67.8 | Fit: 6.4/10"
+C100483,N/A,Data Scientist,3.4,Reject,60.5,74.2,21.9,8.0,54.3,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 21.9 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 60.5 | Behavioral: 74.2 | Practical: 21.9 | Fit: 8.0/10"
+C100484,N/A,Data Scientist,2.1,Consider,77.7,60.4,37.2,4.7,58.2,6,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (60.4) shows some collaboration concerns
+• ✅ Good technical foundation (77.7)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 58.2** - Borderline candidate requiring deeper evaluation"
+C100488,N/A,Machine Learning Engineer,0.0,Consider,63.1,80.8,20.9,7.6,56.2,7,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (63.1) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (80.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 56.2** - Borderline candidate requiring deeper evaluation"
+C100494,N/A,Machine Learning Engineer,4.3,Reject,75.8,85.9,26.1,8.3,64.1,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 26.1 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 75.8 | Behavioral: 85.9 | Practical: 26.1 | Fit: 8.3/10"
+C100508,N/A,Data Scientist,2.7,Consider,64.0,57.6,28.0,6.9,52.1,6,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.0) is marginal - may need ramp-up time
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 52.1** - Borderline candidate requiring deeper evaluation"
+C100512,N/A,Data Scientist,6.2,Consider,76.5,87.9,71.3,5.2,75.3,7,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (76.5)
+• ✅ Solid behavioral skills (87.9)
+• ✅ Adequate practical ability (71.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 75.3** - Borderline candidate requiring deeper evaluation"
+C100515,N/A,Machine Learning Engineer,8.0,Reject,83.2,67.9,58.8,7.4,71.1,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 58.8 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 83.2 | Behavioral: 67.9 | Practical: 58.8 | Fit: 7.4/10"
+C100531,N/A,Machine Learning Engineer,2.0,Consider,67.2,70.8,61.0,7.0,66.5,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (67.2) is marginal - may need ramp-up time
+• ⚠️ Practical skills (61.0) need development
+• ✅ Solid behavioral skills (70.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 66.5** - Borderline candidate requiring deeper evaluation"
+C100533,N/A,Data Scientist,5.4,Reject,97.0,84.9,32.4,7.5,72.4,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 32.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 97.0 | Behavioral: 84.9 | Practical: 32.4 | Fit: 7.5/10"
+C100537,N/A,Machine Learning Engineer,3.3,Reject,79.5,84.5,69.0,8.5,78.2,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 78.2 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 79.5 | Behavioral: 84.5 | Practical: 69.0 | Fit: 8.5/10"
+C100542,N/A,Machine Learning Engineer,4.0,Hire,84.8,65.4,78.8,8.1,77.8,5,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Competent hands-on skills
+✅ Perfect cultural alignment
+✅ Solid professional background
+
+**Detailed Assessment:**
+• Technical score of 84.8 meets our standards
+• Practical score of 78.8 shows ability to deliver
+• Cultural fit rating of 8.1/10 indicates excellent team match
+• 4.0 years experience with proven track record
+
+**Score Summary:** Technical: 84.8 | Behavioral: 65.4 | Practical: 78.8 | Fit: 8.1/10
+**Overall Score: 77.8** - Strong candidate recommended for offer"
+C100554,N/A,Machine Learning Engineer,3.4,Hire,79.2,61.7,28.3,5.4,57.0,4,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Solid professional background
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 79.2 meets our standards
+• 3.4 years experience with proven track record
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 79.2 | Behavioral: 61.7 | Practical: 28.3 | Fit: 5.4/10
+**Overall Score: 57.0** - Strong candidate recommended for offer"
+C100562,N/A,Machine Learning Engineer,4.0,Consider,64.5,75.1,65.6,6.4,67.4,6,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.5) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (75.1)
+• ✅ Adequate practical ability (65.6)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.4** - Borderline candidate requiring deeper evaluation"
+C100563,N/A,Data Scientist,6.3,Consider,85.2,67.5,34.9,7.6,64.8,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (67.5) shows some collaboration concerns
+• ✅ Good technical foundation (85.2)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 64.8** - Borderline candidate requiring deeper evaluation"
+C100564,N/A,Data Scientist,0.0,Consider,72.6,62.8,32.4,6.0,56.8,4,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (62.8) shows some collaboration concerns
+• ✅ Good technical foundation (72.6)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 56.8** - Borderline candidate requiring deeper evaluation"
+C100567,N/A,Machine Learning Engineer,2.9,Consider,97.2,72.1,86.9,5.6,83.7,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (97.2)
+• ✅ Solid behavioral skills (72.1)
+• ✅ Adequate practical ability (86.9)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 83.7** - Borderline candidate requiring deeper evaluation"
+C100569,N/A,Machine Learning Engineer,1.1,Reject,81.2,78.5,23.4,7.0,62.1,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 23.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 81.2 | Behavioral: 78.5 | Practical: 23.4 | Fit: 7.0/10"
+C100586,N/A,Machine Learning Engineer,5.0,Consider,81.8,57.9,72.4,7.4,72.2,6,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (81.8)
+• ✅ Adequate practical ability (72.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 72.2** - Borderline candidate requiring deeper evaluation"
+C100588,N/A,Data Scientist,7.3,Reject,92.3,68.2,29.0,6.1,64.2,5,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 29.0 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 92.3 | Behavioral: 68.2 | Practical: 29.0 | Fit: 6.1/10"
+C100603,N/A,Data Scientist,11.0,Hire,86.1,85.3,36.6,7.6,70.0,6,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Exceptional technical knowledge
+✅ Outstanding communication and collaboration
+✅ Good cultural fit
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Technical test score of 86.1 demonstrates strong ML/DS fundamentals
+• Behavioral score of 85.3 shows excellent soft skills
+• Cultural fit of 7.6/10 suggests smooth integration
+• 11.0 years experience brings valuable expertise
+
+**Score Summary:** Technical: 86.1 | Behavioral: 85.3 | Practical: 36.6 | Fit: 7.6/10
+**Overall Score: 70.0** - Strong candidate recommended for offer"
+C100604,N/A,Data Scientist,6.5,Reject,65.6,72.8,34.3,7.0,58.4,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 34.3 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 65.6 | Behavioral: 72.8 | Practical: 34.3 | Fit: 7.0/10"
+C100616,N/A,Machine Learning Engineer,8.1,Consider,76.5,82.1,71.6,9.1,77.9,8,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (76.5)
+• ✅ Solid behavioral skills (82.1)
+• ✅ Adequate practical ability (71.6)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 77.9** - Borderline candidate requiring deeper evaluation"
+C100618,N/A,Machine Learning Engineer,4.6,Consider,100.0,58.8,33.8,7.3,67.1,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (100.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.1** - Borderline candidate requiring deeper evaluation"
+C100620,N/A,Machine Learning Engineer,0.0,Consider,64.0,59.3,48.4,7.1,58.8,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.0) is marginal - may need ramp-up time
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 58.8** - Borderline candidate requiring deeper evaluation"
+C100622,N/A,Data Scientist,6.5,Consider,80.4,72.6,65.1,6.5,72.3,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (80.4)
+• ✅ Solid behavioral skills (72.6)
+• ✅ Adequate practical ability (65.1)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 72.3** - Borderline candidate requiring deeper evaluation"
+C100625,N/A,Data Scientist,3.1,Reject,69.3,69.2,55.7,9.1,67.4,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 55.7 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 69.3 | Behavioral: 69.2 | Practical: 55.7 | Fit: 9.1/10"
+C100643,N/A,Data Scientist,5.9,Hire,62.9,82.8,30.9,8.6,60.6,5,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Outstanding communication and collaboration
+✅ Perfect cultural alignment
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Behavioral score of 82.8 shows excellent soft skills
+• Cultural fit rating of 8.6/10 indicates excellent team match
+• 5.9 years experience brings valuable expertise
+
+**Score Summary:** Technical: 62.9 | Behavioral: 82.8 | Practical: 30.9 | Fit: 8.6/10
+**Overall Score: 60.6** - Strong candidate recommended for offer"
+C100650,N/A,Machine Learning Engineer,11.1,Reject,100.0,72.3,67.7,9.1,82.5,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 82.5 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 100.0 | Behavioral: 72.3 | Practical: 67.7 | Fit: 9.1/10"
+C100652,N/A,Machine Learning Engineer,6.5,Reject,87.7,87.9,72.0,5.8,80.1,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 80.1 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 87.7 | Behavioral: 87.9 | Practical: 72.0 | Fit: 5.8/10"
+C100672,N/A,Data Scientist,0.3,Hire,67.4,70.4,67.2,9.4,70.8,5,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Good team player
+✅ Competent hands-on skills
+✅ Perfect cultural alignment
+
+**Detailed Assessment:**
+• Behavioral assessment of 70.4 indicates strong interpersonal skills
+• Practical score of 67.2 shows ability to deliver
+• Cultural fit rating of 9.4/10 indicates excellent team match
+
+**Score Summary:** Technical: 67.4 | Behavioral: 70.4 | Practical: 67.2 | Fit: 9.4/10
+**Overall Score: 70.8** - Strong candidate recommended for offer"
+C100687,N/A,Data Scientist,0.6,Consider,64.1,65.8,69.4,8.0,67.7,5,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.1) is marginal - may need ramp-up time
+• ⚠️ Behavioral score (65.8) shows some collaboration concerns
+• ✅ Adequate practical ability (69.4)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.7** - Borderline candidate requiring deeper evaluation"
+C100688,N/A,Machine Learning Engineer,3.5,Consider,70.0,69.8,31.8,8.4,59.9,4,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (69.8) shows some collaboration concerns
+• ✅ Good technical foundation (70.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 59.9** - Borderline candidate requiring deeper evaluation"
+C100689,N/A,Data Scientist,0.0,Consider,60.3,80.6,23.4,7.0,55.3,7,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (60.3) is marginal - may need ramp-up time
+• ✅ Solid behavioral skills (80.6)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 55.3** - Borderline candidate requiring deeper evaluation"
+C100691,N/A,Machine Learning Engineer,2.8,Consider,83.9,67.6,64.4,6.9,72.5,4,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (67.6) shows some collaboration concerns
+• ⚠️ Practical skills (64.4) need development
+• ✅ Good technical foundation (83.9)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 72.5** - Borderline candidate requiring deeper evaluation"
+C100694,N/A,Data Scientist,0.0,Consider,70.8,81.1,28.0,10.0,63.5,6,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (70.8)
+• ✅ Solid behavioral skills (81.1)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 63.5** - Borderline candidate requiring deeper evaluation"
+C100695,N/A,Data Scientist,2.9,Reject,81.1,84.7,60.2,4.9,72.5,6,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Cultural fit concerns
+
+**Detailed Assessment:**
+• Cultural fit rating of 4.9/10 suggests misalignment with team values
+
+**Score Summary:** Technical: 81.1 | Behavioral: 84.7 | Practical: 60.2 | Fit: 4.9/10"
+C100696,N/A,Machine Learning Engineer,6.9,Reject,66.6,75.3,73.9,6.5,70.8,4,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 66.6 | Behavioral: 75.3 | Practical: 73.9 | Fit: 6.5/10"
+C100701,N/A,Machine Learning Engineer,0.2,Reject,76.5,77.3,59.8,6.8,70.8,7,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 59.8 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 76.5 | Behavioral: 77.3 | Practical: 59.8 | Fit: 6.8/10"
+C100710,N/A,Data Scientist,2.2,Hire,77.8,68.6,54.1,7.0,67.6,7,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Good cultural fit
+
+**Detailed Assessment:**
+• Technical score of 77.8 meets our standards
+• Cultural fit of 7.0/10 suggests smooth integration
+
+**Score Summary:** Technical: 77.8 | Behavioral: 68.6 | Practical: 54.1 | Fit: 7.0/10
+**Overall Score: 67.6** - Strong candidate recommended for offer"
+C100713,N/A,Machine Learning Engineer,5.8,Hire,78.2,58.0,33.2,8.7,60.5,4,1,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Perfect cultural alignment
+✅ Substantial relevant experience
+
+**Detailed Assessment:**
+• Technical score of 78.2 meets our standards
+• Cultural fit rating of 8.7/10 indicates excellent team match
+• 5.8 years experience brings valuable expertise
+
+**Score Summary:** Technical: 78.2 | Behavioral: 58.0 | Practical: 33.2 | Fit: 8.7/10
+**Overall Score: 60.5** - Strong candidate recommended for offer"
+C100718,N/A,Machine Learning Engineer,3.7,Reject,69.9,53.6,26.5,6.2,52.0,6,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Behavioral assessment score of 53.6 indicates challenges in collaboration
+• Practical test score of 26.5 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 69.9 | Behavioral: 53.6 | Practical: 26.5 | Fit: 6.2/10"
+C100720,N/A,Data Scientist,5.2,Reject,80.4,82.9,59.5,4.8,71.5,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Cultural fit concerns
+
+**Detailed Assessment:**
+• Practical test score of 59.5 demonstrates insufficient hands-on skills
+• Cultural fit rating of 4.8/10 suggests misalignment with team values
+
+**Score Summary:** Technical: 80.4 | Behavioral: 82.9 | Practical: 59.5 | Fit: 4.8/10"
+C100722,N/A,Machine Learning Engineer,6.0,Reject,66.3,68.0,77.0,5.4,68.7,4,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 66.3 | Behavioral: 68.0 | Practical: 77.0 | Fit: 5.4/10"
+C100729,N/A,Data Scientist,3.7,Consider,72.4,72.3,31.9,6.6,59.6,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (72.4)
+• ✅ Solid behavioral skills (72.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 59.6** - Borderline candidate requiring deeper evaluation"
+C100736,N/A,Data Scientist,6.1,Reject,84.1,80.2,76.7,7.4,79.9,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 79.9 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 84.1 | Behavioral: 80.2 | Practical: 76.7 | Fit: 7.4/10"
+C100746,N/A,Machine Learning Engineer,1.8,Reject,78.8,72.9,63.0,10.0,74.7,6,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 74.7 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 78.8 | Behavioral: 72.9 | Practical: 63.0 | Fit: 10.0/10"
+C100748,N/A,Data Scientist,3.6,Reject,88.0,63.7,29.1,9.9,65.4,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 29.1 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 88.0 | Behavioral: 63.7 | Practical: 29.1 | Fit: 9.9/10"
+C100751,N/A,Machine Learning Engineer,0.0,Reject,62.4,71.0,60.0,10.0,67.6,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 67.6 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 62.4 | Behavioral: 71.0 | Practical: 60.0 | Fit: 10.0/10"
+C100754,N/A,Data Scientist,3.4,Reject,100.0,89.5,34.6,7.4,75.2,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 34.6 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 100.0 | Behavioral: 89.5 | Practical: 34.6 | Fit: 7.4/10"
+C100767,N/A,Data Scientist,6.0,Reject,91.6,66.4,67.2,6.9,75.7,5,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 75.7 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 91.6 | Behavioral: 66.4 | Practical: 67.2 | Fit: 6.9/10"
+C100776,N/A,Machine Learning Engineer,1.8,Hire,73.1,85.4,68.2,7.0,74.4,4,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Competent hands-on skills
+✅ Good cultural fit
+
+**Detailed Assessment:**
+• Technical score of 73.1 meets our standards
+• Behavioral score of 85.4 shows excellent soft skills
+• Practical score of 68.2 shows ability to deliver
+• Cultural fit of 7.0/10 suggests smooth integration
+
+**Score Summary:** Technical: 73.1 | Behavioral: 85.4 | Practical: 68.2 | Fit: 7.0/10
+**Overall Score: 74.4** - Strong candidate recommended for offer"
+C100779,N/A,Data Scientist,6.7,Reject,72.9,78.6,35.8,3.9,59.8,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Cultural fit concerns
+
+**Detailed Assessment:**
+• Practical test score of 35.8 demonstrates insufficient hands-on skills
+• Cultural fit rating of 3.9/10 suggests misalignment with team values
+
+**Score Summary:** Technical: 72.9 | Behavioral: 78.6 | Practical: 35.8 | Fit: 3.9/10"
+C100809,N/A,Data Scientist,2.0,Consider,75.1,79.9,28.9,9.3,64.2,6,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (75.1)
+• ✅ Solid behavioral skills (79.9)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 64.2** - Borderline candidate requiring deeper evaluation"
+C100814,N/A,Data Scientist,3.4,Consider,80.3,66.4,26.1,6.5,59.0,4,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (66.4) shows some collaboration concerns
+• ✅ Good technical foundation (80.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 59.0** - Borderline candidate requiring deeper evaluation"
+C100817,N/A,Machine Learning Engineer,10.0,Consider,99.0,73.0,76.7,3.6,79.5,4,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (99.0)
+• ✅ Solid behavioral skills (73.0)
+• ✅ Adequate practical ability (76.7)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 79.5** - Borderline candidate requiring deeper evaluation"
+C100818,N/A,Data Scientist,2.0,Reject,68.0,89.4,24.9,7.3,60.9,4,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 24.9 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 68.0 | Behavioral: 89.4 | Practical: 24.9 | Fit: 7.3/10"
+C100835,N/A,Data Scientist,8.0,Consider,100.0,50.6,68.0,5.7,73.8,8,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (100.0)
+• ✅ Adequate practical ability (68.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 73.8** - Borderline candidate requiring deeper evaluation"
+C100849,N/A,Data Scientist,4.3,Reject,80.0,64.1,29.4,6.3,59.1,8,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 29.4 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 80.0 | Behavioral: 64.1 | Practical: 29.4 | Fit: 6.3/10"
+C100853,N/A,Data Scientist,6.4,Consider,82.1,69.8,31.1,5.3,60.8,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (69.8) shows some collaboration concerns
+• ✅ Good technical foundation (82.1)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 60.8** - Borderline candidate requiring deeper evaluation"
+C100866,N/A,Machine Learning Engineer,11.2,Consider,86.9,82.3,80.0,6.4,81.4,7,2,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (86.9)
+• ✅ Solid behavioral skills (82.3)
+• ✅ Adequate practical ability (80.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 81.4** - Borderline candidate requiring deeper evaluation"
+C100875,N/A,Data Scientist,0.0,Consider,64.9,67.1,54.3,7.7,63.5,4,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Technical score (64.9) is marginal - may need ramp-up time
+• ⚠️ Behavioral score (67.1) shows some collaboration concerns
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 63.5** - Borderline candidate requiring deeper evaluation"
+C100885,N/A,Machine Learning Engineer,2.5,Consider,57.6,67.3,59.0,7.0,61.7,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (67.3) shows some collaboration concerns
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 61.7** - Borderline candidate requiring deeper evaluation"
+C100887,N/A,Data Scientist,5.9,Consider,72.8,70.9,71.9,8.9,73.7,6,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (72.8)
+• ✅ Solid behavioral skills (70.9)
+• ✅ Adequate practical ability (71.9)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 73.7** - Borderline candidate requiring deeper evaluation"
+C100888,N/A,Data Scientist,2.0,Hire,71.0,39.6,26.8,7.0,49.8,7,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Good cultural fit
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 71.0 meets our standards
+• Cultural fit of 7.0/10 suggests smooth integration
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 71.0 | Behavioral: 39.6 | Practical: 26.8 | Fit: 7.0/10
+**Overall Score: 49.8** - Strong candidate recommended for offer"
+C100889,N/A,Data Scientist,4.7,Consider,86.1,78.3,31.6,8.4,67.6,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (86.1)
+• ✅ Solid behavioral skills (78.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 67.6** - Borderline candidate requiring deeper evaluation"
+C100903,N/A,Data Scientist,7.3,Hire,82.3,80.4,26.3,6.3,63.1,5,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Outstanding communication and collaboration
+✅ Substantial relevant experience
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 82.3 meets our standards
+• Behavioral score of 80.4 shows excellent soft skills
+• 7.3 years experience brings valuable expertise
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 82.3 | Behavioral: 80.4 | Practical: 26.3 | Fit: 6.3/10
+**Overall Score: 63.1** - Strong candidate recommended for offer"
+C100904,N/A,Machine Learning Engineer,0.3,Reject,90.3,72.7,23.6,6.8,63.7,5,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+❌ Insufficient experience for role requirements
+
+**Detailed Assessment:**
+• Practical test score of 23.6 demonstrates insufficient hands-on skills
+• With 0.3 years experience and overall score of 63.7, candidate needs more development
+
+**Score Summary:** Technical: 90.3 | Behavioral: 72.7 | Practical: 23.6 | Fit: 6.8/10"
+C100908,N/A,Data Scientist,7.0,Reject,95.5,71.4,30.5,6.2,66.6,8,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 30.5 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 95.5 | Behavioral: 71.4 | Practical: 30.5 | Fit: 6.2/10"
+C100921,N/A,Data Scientist,3.5,Reject,100.0,58.8,69.6,8.1,78.7,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Poor communication and teamwork
+
+**Detailed Assessment:**
+• Behavioral assessment score of 58.8 indicates challenges in collaboration
+
+**Score Summary:** Technical: 100.0 | Behavioral: 58.8 | Practical: 69.6 | Fit: 8.1/10"
+C100932,N/A,Machine Learning Engineer,4.6,Consider,84.1,76.1,70.8,6.8,76.5,5,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (84.1)
+• ✅ Solid behavioral skills (76.1)
+• ✅ Adequate practical ability (70.8)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 76.5** - Borderline candidate requiring deeper evaluation"
+C100933,N/A,Data Scientist,4.6,Hire,52.1,76.3,24.3,6.1,50.7,7,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Good team player
+✅ Solid professional background
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Behavioral assessment of 76.3 indicates strong interpersonal skills
+• 4.6 years experience with proven track record
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 52.1 | Behavioral: 76.3 | Practical: 24.3 | Fit: 6.1/10
+**Overall Score: 50.7** - Strong candidate recommended for offer"
+C100935,N/A,Machine Learning Engineer,9.2,Reject,83.2,82.5,63.8,7.5,76.4,6,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 76.4 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 83.2 | Behavioral: 82.5 | Practical: 63.8 | Fit: 7.5/10"
+C100937,N/A,Data Scientist,0.0,Hire,64.5,77.8,64.0,6.7,67.9,4,0,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Good team player
+✅ Good cultural fit
+
+**Detailed Assessment:**
+• Behavioral assessment of 77.8 indicates strong interpersonal skills
+• Cultural fit of 6.7/10 suggests smooth integration
+
+**Score Summary:** Technical: 64.5 | Behavioral: 77.8 | Practical: 64.0 | Fit: 6.7/10
+**Overall Score: 67.9** - Strong candidate recommended for offer"
+C100938,N/A,Data Scientist,1.4,Hire,81.5,78.9,27.9,5.8,62.4,5,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Good team player
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 81.5 meets our standards
+• Behavioral assessment of 78.9 indicates strong interpersonal skills
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 81.5 | Behavioral: 78.9 | Practical: 27.9 | Fit: 5.8/10
+**Overall Score: 62.4** - Strong candidate recommended for offer"
+C100940,N/A,Data Scientist,2.3,Reject,71.1,87.2,53.0,5.3,67.9,4,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 53.0 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 71.1 | Behavioral: 87.2 | Practical: 53.0 | Fit: 5.3/10"
+C100941,N/A,Data Scientist,8.6,Consider,93.3,65.8,78.0,5.8,78.3,8,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Behavioral score (65.8) shows some collaboration concerns
+• ✅ Good technical foundation (93.3)
+• ✅ Adequate practical ability (78.0)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 78.3** - Borderline candidate requiring deeper evaluation"
+C100944,N/A,Machine Learning Engineer,7.3,Reject,100.0,71.3,35.6,6.5,70.0,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 35.6 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 100.0 | Behavioral: 71.3 | Practical: 35.6 | Fit: 6.5/10"
+C100946,N/A,Machine Learning Engineer,8.9,Consider,86.4,71.7,70.2,10.0,79.2,8,1,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (86.4)
+• ✅ Solid behavioral skills (71.7)
+• ✅ Adequate practical ability (70.2)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 79.2** - Borderline candidate requiring deeper evaluation"
+C100953,N/A,Machine Learning Engineer,11.1,Reject,100.0,77.4,35.2,6.4,71.3,5,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 35.2 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 100.0 | Behavioral: 77.4 | Practical: 35.2 | Fit: 6.4/10"
+C100959,N/A,Data Scientist,8.5,Reject,77.2,60.5,35.5,8.0,60.8,7,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 35.5 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 77.2 | Behavioral: 60.5 | Practical: 35.5 | Fit: 8.0/10"
+C100963,N/A,Data Scientist,3.3,Reject,70.8,81.4,26.2,7.0,60.0,7,0,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+
+**Detailed Assessment:**
+• Practical test score of 26.2 demonstrates insufficient hands-on skills
+
+**Score Summary:** Technical: 70.8 | Behavioral: 81.4 | Practical: 26.2 | Fit: 7.0/10"
+C100965,N/A,Data Scientist,5.9,Reject,77.7,73.2,67.1,8.0,73.6,8,2,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Overall profile not competitive
+
+**Detailed Assessment:**
+• Overall score of 73.6 below hiring bar. Multiple areas need improvement
+
+**Score Summary:** Technical: 77.7 | Behavioral: 73.2 | Practical: 67.1 | Fit: 8.0/10"
+C100967,N/A,Data Scientist,5.4,Consider,81.3,58.3,64.8,7.1,69.6,4,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ⚠️ Practical skills (64.8) need development
+• ✅ Good technical foundation (81.3)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 69.6** - Borderline candidate requiring deeper evaluation"
+C100974,N/A,Data Scientist,3.5,Hire,78.5,68.3,25.0,7.0,59.0,7,2,"**HIRE RECOMMENDATION**
+
+**Key Strengths:**
+✅ Solid technical foundation
+✅ Good cultural fit
+✅ Solid professional background
+✅ Industry-recognized certifications
+
+**Detailed Assessment:**
+• Technical score of 78.5 meets our standards
+• Cultural fit of 7.0/10 suggests smooth integration
+• 3.5 years experience with proven track record
+• Holds 2 relevant certifications showing commitment to learning
+
+**Score Summary:** Technical: 78.5 | Behavioral: 68.3 | Practical: 25.0 | Fit: 7.0/10
+**Overall Score: 59.0** - Strong candidate recommended for offer"
+C100984,N/A,Data Scientist,9.6,Consider,99.8,72.5,38.9,6.3,71.0,4,0,"**FURTHER CONSIDERATION NEEDED**
+
+**Mixed Signals:**
+• ✅ Good technical foundation (99.8)
+• ✅ Solid behavioral skills (72.5)
+
+**Recommendation:** Additional interview round or trial project recommended to assess fit
+**Overall Score: 71.0** - Borderline candidate requiring deeper evaluation"
+C100991,N/A,Machine Learning Engineer,11.0,Reject,90.4,66.2,73.5,6.5,76.7,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 90.4 | Behavioral: 66.2 | Practical: 73.5 | Fit: 6.5/10"
+C100998,N/A,Data Scientist,7.0,Reject,81.9,74.5,26.9,6.4,61.8,4,1,"**REJECTION DECISION**
+
+**Key Reasons:**
+❌ Failed practical coding assessment
+⚠️ Limited technical skill diversity
+
+**Detailed Assessment:**
+• Practical test score of 26.9 demonstrates insufficient hands-on skills
+• Only 4 core data science skills listed
+
+**Score Summary:** Technical: 81.9 | Behavioral: 74.5 | Practical: 26.9 | Fit: 6.4/10"

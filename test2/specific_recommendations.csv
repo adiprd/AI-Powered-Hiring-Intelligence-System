@@ -1,0 +1,11 @@
+candidate_id,name,performance_score,position,experience,skills,interview_score,practical_score,salary
+C100759,Jeremy Miller,96.0,Senior Data Scientist,10,TensorFlow; MLOps; Kubernetes; Airflow; Docker; Pandas; Python; SQL; Scikit-Learn,94,96,348380.0
+C100377,Joseph Hernandez,95.6,Senior Data Scientist,16,Kubernetes; Airflow; PyTorch; Spark; Docker; Pandas; Python; AWS; SQL,95,94,443793.0
+C100538,Joseph Bradley,95.20000000000002,Senior Data Scientist,18,Deep Learning; Kubernetes; Spark; TensorFlow; XGBoost; Pandas; AWS; Docker; SQL,92,96,482930.0
+C100669,John Giles,95.20000000000002,Senior Data Scientist,16,TensorFlow; MLOps; PyTorch; Spark; Docker; Pandas; Python; Scikit-Learn; XGBoost,92,96,447492.0
+C100177,April Finley,95.2,Senior Data Scientist,21,Airflow; TensorFlow; Deep Learning; Kubernetes; Pandas; Docker; Scikit-Learn; Python; AWS,93,95,520495.0
+C100519,Alexander Fernandez,95.2,Senior Data Scientist,22,TensorFlow; Airflow; Kubernetes; PyTorch; XGBoost; AWS; Python; Pandas; SQL,95,93,535771.0
+C100271,Bobby Blair,94.80000000000001,Senior Data Scientist,12,PyTorch; Spark; Kubernetes; TensorFlow; AWS; Python; Docker; SQL; XGBoost,93,94,391525.0
+C100385,Mary Williams,94.80000000000001,Senior Data Scientist,17,TensorFlow; Airflow; Deep Learning; Spark; Pandas; SQL; Python; Scikit-Learn; XGBoost,92,95,443942.0
+C100598,Jennifer Glenn,94.80000000000001,Senior Data Scientist,21,Kubernetes; PyTorch; Spark; Deep Learning; AWS; Pandas; XGBoost; SQL; Scikit-Learn,93,94,528911.0
+C100314,Melissa Gordon,94.4,Senior Data Scientist,19,TensorFlow; PyTorch; MLOps; Airflow; Python; AWS; Scikit-Learn; XGBoost; SQL,90,96,490583.0
