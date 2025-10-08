@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hiring Intelligence System - Enhanced</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <style>
+        .tab-active { border-bottom: 3px solid #2563eb; color: #2563eb; }
+        .modal { display: none; }
+        .modal.active { display: flex; }
+        .progress-bar { transition: width 0.3s ease; }
+        .drag-over { border-color: #2563eb; background-color: #eff6ff; }
+        .syntax-highlight { font-family: 'Courier New', monospace; background: #1e293b; color: #e2e8f0; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 via-white to-purple-50 min-h-screen">
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-6 py-6">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-3xl font-bold">🎯 AI Hiring Intelligence System</h1>
+                    <p class="text-blue-100 mt-1">Smart Candidate Scoring & Job Matching</p>
+                </div>
+                <div class="flex gap-3">
+                    <button onclick="openModal('importModal')" class="bg-green-500 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-600 transition shadow-lg">
+                        📂 Import CSV/Excel
+                    </button>
+                    <button onclick="openModal('candidateModal')" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition shadow-lg">
+                        ➕ Add Candidate
+                    </button>
+                    <button onclick="openModal('jobModal')" class="bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold hover:bg-purple-800 transition shadow-lg">
+                        ➕ Add Job
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="max-w-7xl mx-auto px-6 mt-6">
+        <div class="flex gap-2 border-b border-gray-200">
+            <button onclick="switchTab('dashboard')" id="tab-dashboard" class="tab-active px-6 py-3 font-semibold">Dashboard</button>
+            <button onclick="switchTab('candidates')" id="tab-candidates" class="px-6 py-3 font-semibold text-gray-600">Candidates</button>
+            <button onclick="switchTab('jobs')" id="tab-jobs" class="px-6 py-3 font-semibold text-gray-600">Jobs</button>
+            <button onclick="switchTab('matching')" id="tab-matching" class="px-6 py-3 font-semibold text-gray-600">Job Matching</button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto px-6 py-8">
+        <!-- Dashboard Tab -->
+        <div id="content-dashboard" class="tab-content">
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-4 gap-6 mb-6">
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-blue-500">
+                    <p class="text-gray-600 text-sm font-medium">Total Candidates</p>
+                    <p id="stat-candidates" class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-purple-500">
+                    <p class="text-gray-600 text-sm font-medium">Open Positions</p>
+                    <p id="stat-jobs" class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-green-500">
+                    <p class="text-gray-600 text-sm font-medium">Strong Hires</p>
+                    <p id="stat-strong" class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-yellow-500">
+                    <p class="text-gray-600 text-sm font-medium">Avg Score</p>
+                    <p id="stat-avg" class="text-3xl font-bold text-gray-900 mt-1">0</p>
+                </div>
+            </div>
+
+            <!-- Top Candidates -->
+            <div class="bg-white rounded-xl shadow-md p-6">
+                <h2 class="text-xl font-bold text-gray-900 mb-4">🌟 Top Candidates</h2>
+                <div id="top-candidates" class="space-y-3"></div>
+            </div>
+        </div>
+
+        <!-- Candidates Tab -->
+        <div id="content-candidates" class="tab-content hidden">
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="p-6 border-b border-gray-200">
+                    <h2 class="text-xl font-bold text-gray-900">👥 All Candidates</h2>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Name</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Experience</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Tech Score</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Behavioral</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Practical</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Composite</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Status</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="candidates-table" class="divide-y divide-gray-200"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- Jobs Tab -->
+        <div id="content-jobs" class="tab-content hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="jobs-grid"></div>
+        </div>
+
+        <!-- Matching Tab -->
+        <div id="content-matching" class="tab-content hidden">
+            <div class="bg-white rounded-xl shadow-md p-6 mb-6">
+                <h2 class="text-xl font-bold text-gray-900 mb-4">🎯 Select Job Position</h2>
+                <select id="job-select" onchange="showJobMatches()" class="w-full p-3 border border-gray-300 rounded-lg">
+                    <option value="">-- Select Job --</option>
+                </select>
+            </div>
+            <div id="job-matches"></div>
+        </div>
+    </div>
+
+    <!-- Import Modal -->
+    <div id="importModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
+        <div class="bg-white rounded-xl shadow-2xl max-w-2xl w-full mx-4">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center">
+                <h2 class="text-2xl font-bold text-gray-900">📂 Import Candidates</h2>
+                <button onclick="closeModal('importModal')" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <div class="p-6">
+                <div id="drop-zone" class="border-3 border-dashed border-gray-300 rounded-xl p-12 text-center hover:border-blue-500 transition cursor-pointer">
+                    <div class="text-6xl mb-4">📁</div>
+                    <p class="text-lg font-semibold text-gray-700 mb-2">Drag & Drop your file here</p>
+                    <p class="text-sm text-gray-500 mb-4">or click to browse</p>
+                    <input type="file" id="file-input" accept=".csv,.xlsx,.xls" class="hidden">
+                    <button onclick="document.getElementById('file-input').click()" class="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">
+                        Choose File
+                    </button>
+                    <p class="text-xs text-gray-400 mt-4">Supported formats: CSV, XLSX, XLS</p>
+                </div>
+                <div id="import-progress" class="mt-6 hidden">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-medium text-gray-700">Importing...</span>
+                        <span id="progress-text" class="text-sm font-medium text-blue-600">0%</span>
+                    </div>
+                    <div class="w-full h-3 bg-gray-200 rounded-full overflow-hidden">
+                        <div id="progress-bar-import" class="h-full bg-blue-600 transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                </div>
+                <div id="import-result" class="mt-4 hidden"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- View Profile Modal -->
+    <div id="profileModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50 overflow-y-auto">
+        <div class="bg-white rounded-xl shadow-2xl max-w-5xl w-full mx-4 my-8">
+            <div id="profile-content"></div>
+        </div>
+    </div>
+
+    <!-- Add Candidate Modal -->
+    <div id="candidateModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
+        <div class="bg-white rounded-xl shadow-2xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center sticky top-0 bg-white">
+                <h2 class="text-2xl font-bold text-gray-900">➕ Add New Candidate</h2>
+                <button onclick="closeModal('candidateModal')" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <form id="candidateForm" class="p-6 space-y-6">
+                <!-- Personal Data -->
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3 border-b pb-2">👤 Personal Information</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" name="name" placeholder="Full Name *" required class="p-3 border border-gray-300 rounded-lg">
+                        <input type="email" name="email" placeholder="Email *" required class="p-3 border border-gray-300 rounded-lg">
+                        <input type="tel" name="phone" placeholder="Phone" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="number" name="age" placeholder="Age" class="p-3 border border-gray-300 rounded-lg">
+                        <select name="gender" class="p-3 border border-gray-300 rounded-lg">
+                            <option value="">Select Gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <input type="text" name="city" placeholder="City" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="text" name="country" placeholder="Country" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="text" name="languages" placeholder="Languages (comma separated)" class="p-3 border border-gray-300 rounded-lg">
+                    </div>
+                </div>
+
+                <!-- CV Data -->
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3 border-b pb-2">📄 CV Information</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" name="headline" placeholder="Professional Headline *" required class="p-3 border border-gray-300 rounded-lg col-span-2">
+                        <input type="text" name="degree" placeholder="Degree (e.g., Bachelor, Master)" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="text" name="major" placeholder="Major" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="text" name="university" placeholder="University" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="number" name="years_experience" placeholder="Years of Experience *" required class="p-3 border border-gray-300 rounded-lg">
+                        <textarea name="skills" placeholder="Skills (comma separated) *" required class="p-3 border border-gray-300 rounded-lg col-span-2" rows="2"></textarea>
+                        <input type="text" name="certifications" placeholder="Certifications (comma separated)" class="p-3 border border-gray-300 rounded-lg col-span-2">
+                        <input type="text" name="previous_companies" placeholder="Previous Companies (comma separated)" class="p-3 border border-gray-300 rounded-lg col-span-2">
+                        <input type="number" name="current_salary_usd" placeholder="Current Salary (USD)" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="number" name="expected_salary_usd" placeholder="Expected Salary (USD) *" required class="p-3 border border-gray-300 rounded-lg">
+                    </div>
+                </div>
+
+                <!-- Interview Data -->
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3 border-b pb-2">💬 Interview Information</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <input type="text" name="interviewer_name" placeholder="Interviewer Name" class="p-3 border border-gray-300 rounded-lg">
+                        <input type="date" name="interview_date" class="p-3 border border-gray-300 rounded-lg">
+                        <textarea name="tech_questions" placeholder="Technical Questions Asked" class="p-3 border border-gray-300 rounded-lg col-span-2" rows="2"></textarea>
+                        <textarea name="tech_answers" placeholder="Technical Answers (AI will score this) *" required class="p-3 border border-gray-300 rounded-lg col-span-2" rows="3"></textarea>
+                        <textarea name="behavioral_questions" placeholder="Behavioral Questions" class="p-3 border border-gray-300 rounded-lg col-span-2" rows="2"></textarea>
+                        <textarea name="behavioral_answers" placeholder="Behavioral Answers (AI will score this) *" required class="p-3 border border-gray-300 rounded-lg col-span-2" rows="3"></textarea>
+                    </div>
+                </div>
+
+                <!-- Practical Test -->
+                <div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-3 border-b pb-2">🧪 Practical Test</h3>
+                    <div class="space-y-4">
+                        <textarea name="task_description" placeholder="Task Description" class="p-3 border border-gray-300 rounded-lg w-full" rows="2"></textarea>
+                        <input type="text" name="expected_keywords" placeholder="Expected Keywords (comma separated for AI scoring) *" required class="p-3 border border-gray-300 rounded-lg w-full">
+                        <textarea name="candidate_answer" placeholder="Candidate's Answer/Code (AI will score this) *" required class="p-3 border border-gray-300 rounded-lg w-full" rows="4"></textarea>
+                    </div>
+                </div>
+
+                <div class="flex justify-end gap-3 pt-4 border-t">
+                    <button type="button" onclick="closeModal('candidateModal')" class="px-6 py-3 border border-gray-300 rounded-lg font-semibold hover:bg-gray-50">Cancel</button>
+                    <button type="submit" class="px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700">Add Candidate & AI Score</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Job Modal -->
+    <div id="jobModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
+        <div class="bg-white rounded-xl shadow-2xl max-w-3xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="p-6 border-b border-gray-200 flex justify-between items-center sticky top-0 bg-white">
+                <h2 class="text-2xl font-bold text-gray-900">💼 Add New Job Position</h2>
+                <button onclick="closeModal('jobModal')" class="text-gray-500 hover:text-gray-700 text-2xl">&times;</button>
+            </div>
+            <form id="jobForm" class="p-6 space-y-4">
+                <input type="text" name="title" placeholder="Job Title *" required class="p-3 border border-gray-300 rounded-lg w-full">
+                <div class="grid grid-cols-2 gap-4">
+                    <input type="text" name="department" placeholder="Department" class="p-3 border border-gray-300 rounded-lg">
+                    <input type="text" name="location" placeholder="Location" class="p-3 border border-gray-300 rounded-lg">
+                    <select name="type" class="p-3 border border-gray-300 rounded-lg">
+                        <option value="Full-time">Full-time</option>
+                        <option value="Part-time">Part-time</option>
+                        <option value="Contract">Contract</option>
+                    </select>
+                    <select name="priority" class="p-3 border border-gray-300 rounded-lg">
+                        <option value="HIGH">High Priority</option>
+                        <option value="MEDIUM">Medium Priority</option>
+                        <option value="LOW">Low Priority</option>
+                    </select>
+                    <input type="number" name="min_experience" placeholder="Min Experience (years) *" required class="p-3 border border-gray-300 rounded-lg">
+                    <input type="number" name="max_experience" placeholder="Max Experience (years) *" required class="p-3 border border-gray-300 rounded-lg">
+                    <input type="number" name="salary_min" placeholder="Min Salary (USD) *" required class="p-3 border border-gray-300 rounded-lg">
+                    <input type="number" name="salary_max" placeholder="Max Salary (USD) *" required class="p-3 border border-gray-300 rounded-lg">
+                </div>
+                <textarea name="required_skills" placeholder="Required Skills (comma separated) *" required class="p-3 border border-gray-300 rounded-lg w-full" rows="2"></textarea>
+                <textarea name="preferred_skills" placeholder="Preferred Skills (comma separated)" class="p-3 border border-gray-300 rounded-lg w-full" rows="2"></textarea>
+                <textarea name="description" placeholder="Job Description" class="p-3 border border-gray-300 rounded-lg w-full" rows="3"></textarea>
+                
+                <div class="flex justify-end gap-3 pt-4 border-t">
+                    <button type="button" onclick="closeModal('jobModal')" class="px-6 py-3 border border-gray-300 rounded-lg font-semibold hover:bg-gray-50">Cancel</button>
+                    <button type="submit" class="px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700">Add Job Position</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        let candidates = [];
+        let jobs = [];
+
+        // Enhanced AI Scoring Functions
+        function calculateTechScore(candidate) {
+            if (!candidate.tech_answers || !candidate.expected_keywords) return 50;
+            
+            const answers = candidate.tech_answers.toLowerCase();
+            const keywords = candidate.expected_keywords.toLowerCase().split(',').map(k => k.trim());
+            
+            // Exact match (100% credit)
+            const exactMatches = keywords.filter(keyword => answers.includes(keyword)).length;
+            
+            // Partial match (50% credit)
+            const partialMatches = keywords.filter(keyword => {
+                const words = keyword.split(' ');
+                return words.some(word => answers.includes(word) && !answers.includes(keyword));
+            }).length;
+            
+            const matchScore = ((exactMatches + partialMatches * 0.5) / keywords.length) * 50;
+            
+            // Technical terms bonus
+            const techTerms = ['algorithm', 'function', 'class', 'api', 'database', 'framework', 
+                              'optimization', 'scalability', 'architecture', 'design pattern'];
+            const techCount = techTerms.filter(term => answers.includes(term)).length;
+            const techBonus = Math.min(techCount * 3, 20);
+            
+            // Code examples bonus
+            const hasCodeExamples = answers.includes('function') || answers.includes('def') || 
+                                   answers.includes('class') || answers.includes('const');
+            const codeBonus = hasCodeExamples ? 10 : 0;
+            
+            // Answer length quality
+            const lengthScore = Math.min((answers.length / 200) * 20, 20);
+            
+            return Math.min(matchScore + techBonus + codeBonus + lengthScore, 100);
+        }
+
+        function calculateBehavioralScore(candidate) {
+            if (!candidate.behavioral_answers) return 60;
+            
+            const answers = candidate.behavioral_answers.toLowerCase();
+            
+            // STAR method detection
+            const starKeywords = {
+                situation: ['situation', 'context', 'background', 'scenario'],
+                task: ['task', 'challenge', 'problem', 'objective', 'goal'],
+                action: ['action', 'did', 'implemented', 'executed', 'approached'],
+                result: ['result', 'outcome', 'achieved', 'improved', 'increased', 'decreased']
+            };
+            
+            let starScore = 0;
+            Object.values(starKeywords).forEach(keywords => {
+                if (keywords.some(k => answers.includes(k))) starScore += 10;
+            });
+            
+            // Soft skills identification
+            const softSkills = ['leadership', 'teamwork', 'collaboration', 'communication', 
+                               'problem-solving', 'initiative', 'adaptability', 'creativity'];
+            const softSkillCount = softSkills.filter(skill => answers.includes(skill)).length;
+            const softSkillScore = Math.min(softSkillCount * 5, 25);
+            
+            // Metrics and numbers bonus
+            const hasMetrics = /\d+%|\d+ percent|increased by|decreased by|saved \$|grew/.test(answers);
+            const metricsBonus = hasMetrics ? 15 : 0;
+            
+            // Examples and specificity
+            const hasExamples = answers.includes('example') || answers.includes('instance') || 
+                               answers.includes('for instance') || answers.includes('specifically');
+            const exampleBonus = hasExamples ? 10 : 0;
+            
+            // Answer quality
+            const lengthScore = Math.min((answers.length / 300) * 20, 20);
+            
+            return Math.min(starScore + softSkillScore + metricsBonus + exampleBonus + lengthScore, 100);
+        }
+
+        function calculatePracticalScore(candidate) {
+            if (!candidate.candidate_answer || !candidate.expected_keywords) return 50;
+            
+            const answer = candidate.candidate_answer.toLowerCase();
+            const keywords = candidate.expected_keywords.toLowerCase().split(',').map(k => k.trim());
+            
+            // Keyword matching
+            const matchCount = keywords.filter(keyword => answer.includes(keyword)).length;
+            const correctness = (matchCount / keywords.length) * 40;
+            
+            // Code structure assessment
+            const structureIndicators = ['function', 'class', 'def', 'const', 'let', 'var', 
+                                        'if', 'else', 'for', 'while', 'return'];
+            const structureCount = structureIndicators.filter(ind => answer.includes(ind)).length;
+            const structureScore = Math.min(structureCount * 3, 20);
+            
+            // Logic implementation
+            const logicIndicators = ['if', 'else', 'switch', 'case', 'for', 'while', 'map', 
+                                    'filter', 'reduce', 'foreach'];
+            const logicCount = logicIndicators.filter(ind => answer.includes(ind)).length;
+            const logicScore = Math.min(logicCount * 2, 15);
+            
+            // Best practices detection
+            const bestPractices = ['try', 'catch', 'async', 'await', 'error', 'validation', 
+                                  'const', 'let', 'arrow function'];
+            const practiceCount = bestPractices.filter(bp => answer.includes(bp)).length;
+            const practiceScore = Math.min(practiceCount * 3, 15);
+            
+            // Documentation awareness
+            const hasComments = answer.includes('//') || answer.includes('/*') || 
+                               answer.includes('#') || answer.includes('"""');
+            const docScore = hasComments ? 10 : 0;
+            
+            return Math.min(correctness + structureScore + logicScore + practiceScore + docScore, 100);
+        }
+
+        function calculateAIScores(candidate) {
+            const techScore = Math.round(calculateTechScore(candidate));
+            const behavioralScore = Math.round(calculateBehavioralScore(candidate));
+            const interviewScore = Math.round(techScore * 0.6 + behavioralScore * 0.4);
+            const practicalScore = Math.round(calculatePracticalScore(candidate));
+            
+            const compositeScore = Math.min(Math.round(
+                interviewScore * 0.4 +
+                practicalScore * 0.3 +
+                (parseFloat(candidate.years_experience) || 0) * 5 * 0.2 +
+                30 * 0.1
+            ), 100);
+
+            let recommendation = 'REJECT';
+            if (compositeScore >= 85) recommendation = 'STRONG HIRE';
+            else if (compositeScore >= 70) recommendation = 'HIRE';
+            else if (compositeScore >= 55) recommendation = 'MAYBE';
+
+            return {
+                techScore,
+                behavioralScore,
+                interviewScore,
+                practicalScore,
+                compositeScore,
+                recommendation
+            };
+        }
+
+        function matchCandidateToJob(candidate, job) {
+            const expMatch = (candidate.years_experience >= job.min_experience && 
+                             candidate.years_experience <= job.max_experience) ? 30 : 0;
+            
+            const candidateSkills = (candidate.skills || '').toLowerCase().split(',').map(s => s.trim());
+            const requiredSkills = (job.required_skills || '').toLowerCase().split(',').map(s => s.trim());
+            const preferredSkills = (job.preferred_skills || '').toLowerCase().split(',').map(s => s.trim());
+            
+            const reqMatch = requiredSkills.filter(skill => 
+                candidateSkills.some(cs => cs.includes(skill) || skill.includes(cs))
+            ).length;
+            const prefMatch = preferredSkills.filter(skill => 
+                candidateSkills.some(cs => cs.includes(skill) || skill.includes(cs))
+            ).length;
+            
+            const skillScore = (reqMatch / requiredSkills.length) * 40 + 
+                               (prefMatch / (preferredSkills.length || 1)) * 20;
+            
+            const expectedSalary = parseFloat(candidate.expected_salary_usd) || 0;
+            const salaryMatch = (expectedSalary >= job.salary_min && expectedSalary <= job.salary_max) ? 10 : 0;
+            
+            return Math.round(expMatch + skillScore + salaryMatch);
+        }
+
+        // Import Functions
+        function setupImport() {
+            const dropZone = document.getElementById('drop-zone');
+            const fileInput = document.getElementById('file-input');
+
+            dropZone.addEventListener('click', () => fileInput.click());
+            
+            dropZone.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                dropZone.classList.add('drag-over');
+            });
+
+            dropZone.addEventListener('dragleave', () => {
+                dropZone.classList.remove('drag-over');
+            });
+
+            dropZone.addEventListener('drop', (e) => {
+                e.preventDefault();
+                dropZone.classList.remove('drag-over');
+                const file = e.dataTransfer.files[0];
+                if (file) processFile(file);
+            });
+
+            fileInput.addEventListener('change', (e) => {
+                const file = e.target.files[0];
+                if (file) processFile(file);
+            });
+        }
+
+        function processFile(file) {
+            const fileType = file.name.split('.').pop().toLowerCase();
+            const progressDiv = document.getElementById('import-progress');
+            const resultDiv = document.getElementById('import-result');
+            
+            progressDiv.classList.remove('hidden');
+            resultDiv.classList.add('hidden');
+
+            if (fileType === 'csv') {
+                Papa.parse(file, {
+                    header: true,
+                    skipEmptyLines: true,
+                    complete: function(results) {
+                        importCandidates(results.data);
+                    },
+                    error: function(error) {
+                        showImportError('CSV parsing error: ' + error.message);
+                    }
+                });
+            } else if (fileType === 'xlsx' || fileType === 'xls') {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    try {
+                        const data = new Uint8Array(e.target.result);
+                        const workbook = XLSX.read(data, { type: 'array' });
+                        const firstSheet = workbook.Sheets[workbook.SheetNames[0]];
+                        const jsonData = XLSX.utils.sheet_to_json(firstSheet);
+                        importCandidates(jsonData);
+                    } catch (error) {
+                        showImportError('Excel parsing error: ' + error.message);
+                    }
+                };
+                reader.readAsArrayBuffer(file);
+            } else {
+                showImportError('Unsupported file format. Please use CSV, XLSX, or XLS.');
+            }
+        }
+
+        function importCandidates(data) {
+            let imported = 0;
+            let failed = 0;
+            const total = data.length;
+
+            data.forEach((row, index) => {
+                setTimeout(() => {
+                    try {
+                        // Validate required fields
+                        if (!row.name || !row.email || !row.headline || !row.years_experience || 
+                            !row.skills || !row.expected_salary_usd || !row.tech_answers || 
+                            !row.behavioral_answers || !row.expected_keywords || !row.candidate_answer) {
+                            failed++;
+                        } else {
+                            const candidate = {
+                                id: Date.now() + index,
+                                created_at: new Date().toISOString(),
+                                ...row
+                            };
+                            
+                            candidate.scores = calculateAIScores(candidate);
+                            candidates.push(candidate);
+                            imported++;
+                        }
+                    } catch (error) {
+                        failed++;
+                    }
+
+                    // Update progress
+                    const progress = Math.round(((index + 1) / total) * 100);
+                    document.getElementById('progress-bar-import').style.width = progress + '%';
+                    document.getElementById('progress-text').textContent = progress + '%';
+
+                    // Complete
+                    if (index === total - 1) {
+                        setTimeout(() => {
+                            showImportResult(imported, failed);
+                            updateDashboard();
+                            updateCandidatesTable();
+                        }, 500);
+                    }
+                }, index * 50);
+            });
+        }
+
+        function showImportResult(imported, failed) {
+            const progressDiv = document.getElementById('import-progress');
+            const resultDiv = document.getElementById('import-result');
+            
+            progressDiv.classList.add('hidden');
+            resultDiv.classList.remove('hidden');
+            
+            resultDiv.innerHTML = `
+                <div class="p-4 rounded-lg ${imported > 0 ? 'bg-green-50 border border-green-200' : 'bg-red-50 border border-red-200'}">
+                    <div class="flex items-start gap-3">
+                        <div class="text-2xl">${imported > 0 ? '✅' : '❌'}</div>
+                        <div>
+                            <p class="font-semibold ${imported > 0 ? 'text-green-800' : 'text-red-800'}">
+                                Import ${imported > 0 ? 'Successful' : 'Failed'}
+                            </p>
+                            <p class="text-sm ${imported > 0 ? 'text-green-600' : 'text-red-600'} mt-1">
+                                ${imported} candidates imported successfully
+                                ${failed > 0 ? `, ${failed} failed (missing required fields)` : ''}
+                            </p>
+                            <button onclick="closeModal('importModal')" class="mt-3 px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-semibold hover:bg-blue-700">
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function showImportError(message) {
+            const progressDiv = document.getElementById('import-progress');
+            const resultDiv = document.getElementById('import-result');
+            
+            progressDiv.classList.add('hidden');
+            resultDiv.classList.remove('hidden');
+            
+            resultDiv.innerHTML = `
+                <div class="p-4 rounded-lg bg-red-50 border border-red-200">
+                    <div class="flex items-start gap-3">
+                        <div class="text-2xl">❌</div>
+                        <div>
+                            <p class="font-semibold text-red-800">Import Error</p>
+                            <p class="text-sm text-red-600 mt-1">${message}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // View Profile Function
+        function viewProfile(candidateId) {
+            const candidate = candidates.find(c => c.id === candidateId);
+            if (!candidate) return;
+
+            const recColor = candidate.scores.recommendation === 'STRONG HIRE' ? 'from-green-500 to-green-600' :
+                            candidate.scores.recommendation === 'HIRE' ? 'from-blue-500 to-blue-600' :
+                            candidate.scores.recommendation === 'MAYBE' ? 'from-yellow-500 to-yellow-600' :
+                            'from-red-500 to-red-600';
+
+            const profileHtml = `
+                <!-- Header -->
+                <div class="bg-gradient-to-r ${recColor} text-white p-8">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h2 class="text-3xl font-bold">${candidate.name}</h2>
+                            <p class="text-lg opacity-90 mt-2">${candidate.headline}</p>
+                            <div class="flex gap-4 mt-4 text-sm">
+                                <span>📧 ${candidate.email}</span>
+                                ${candidate.phone ? `<span>📱 ${candidate.phone}</span>` : ''}
+                                ${candidate.city ? `<span>📍 ${candidate.city}${candidate.country ? ', ' + candidate.country : ''}</span>` : ''}
+                            </div>
+                        </div>
+                        <button onclick="closeModal('profileModal')" class="text-white hover:bg-white hover:bg-opacity-20 rounded-full w-10 h-10 flex items-center justify-center text-2xl">
+                            &times;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Score Cards -->
+                <div class="p-6 bg-gray-50">
+                    <div class="grid grid-cols-4 gap-4">
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-xs text-gray-500 mb-2">Technical Score</p>
+                            <div class="flex items-center gap-3">
+                                <div class="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-blue-500 transition-all" style="width: ${candidate.scores.techScore}%"></div>
+                                </div>
+                                <span class="text-2xl font-bold text-blue-600">${candidate.scores.techScore}</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-xs text-gray-500 mb-2">Behavioral Score</p>
+                            <div class="flex items-center gap-3">
+                                <div class="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-purple-500 transition-all" style="width: ${candidate.scores.behavioralScore}%"></div>
+                                </div>
+                                <span class="text-2xl font-bold text-purple-600">${candidate.scores.behavioralScore}</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-xs text-gray-500 mb-2">Practical Score</p>
+                            <div class="flex items-center gap-3">
+                                <div class="flex-1 h-3 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-green-500 transition-all" style="width: ${candidate.scores.practicalScore}%"></div>
+                                </div>
+                                <span class="text-2xl font-bold text-green-600">${candidate.scores.practicalScore}</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow">
+                            <p class="text-xs text-gray-500 mb-2">Composite Score</p>
+                            <div class="text-center">
+                                <span class="text-3xl font-bold text-gray-900">${candidate.scores.compositeScore}</span>
+                                <p class="text-xs font-semibold mt-1 ${candidate.scores.recommendation === 'STRONG HIRE' ? 'text-green-600' : 
+                                    candidate.scores.recommendation === 'HIRE' ? 'text-blue-600' : 
+                                    candidate.scores.recommendation === 'MAYBE' ? 'text-yellow-600' : 'text-red-600'}">
+                                    ${candidate.scores.recommendation}
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="p-6 space-y-6 max-h-[60vh] overflow-y-auto">
+                    <!-- Professional Details -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>🎓</span> Professional Details
+                        </h3>
+                        <div class="grid grid-cols-2 gap-4 text-sm">
+                            ${candidate.degree ? `<div><span class="text-gray-600">Degree:</span> <span class="font-semibold">${candidate.degree}</span></div>` : ''}
+                            ${candidate.major ? `<div><span class="text-gray-600">Major:</span> <span class="font-semibold">${candidate.major}</span></div>` : ''}
+                            ${candidate.university ? `<div><span class="text-gray-600">University:</span> <span class="font-semibold">${candidate.university}</span></div>` : ''}
+                            <div><span class="text-gray-600">Experience:</span> <span class="font-semibold">${candidate.years_experience} years</span></div>
+                            ${candidate.languages ? `<div class="col-span-2"><span class="text-gray-600">Languages:</span> <span class="font-semibold">${candidate.languages}</span></div>` : ''}
+                        </div>
+                    </div>
+
+                    <!-- Compensation -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>💰</span> Compensation
+                        </h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            ${candidate.current_salary_usd ? `
+                            <div>
+                                <p class="text-xs text-gray-500 mb-1">Current Salary</p>
+                                <p class="text-2xl font-bold text-gray-900">${parseInt(candidate.current_salary_usd).toLocaleString()}</p>
+                            </div>` : ''}
+                            <div>
+                                <p class="text-xs text-gray-500 mb-1">Expected Salary</p>
+                                <p class="text-2xl font-bold text-blue-600">${parseInt(candidate.expected_salary_usd).toLocaleString()}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>🛠️</span> Skills & Certifications
+                        </h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="text-sm text-gray-600 mb-2">Skills:</p>
+                                <div class="flex flex-wrap gap-2">
+                                    ${candidate.skills.split(',').map(skill => 
+                                        `<span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-sm font-medium">${skill.trim()}</span>`
+                                    ).join('')}
+                                </div>
+                            </div>
+                            ${candidate.certifications ? `
+                            <div>
+                                <p class="text-sm text-gray-600 mb-2">Certifications:</p>
+                                <div class="flex flex-wrap gap-2">
+                                    ${candidate.certifications.split(',').map(cert => 
+                                        `<span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm font-medium">${cert.trim()}</span>`
+                                    ).join('')}
+                                </div>
+                            </div>` : ''}
+                            ${candidate.previous_companies ? `
+                            <div>
+                                <p class="text-sm text-gray-600 mb-2">Previous Companies:</p>
+                                <p class="text-sm font-semibold">${candidate.previous_companies}</p>
+                            </div>` : ''}
+                        </div>
+                    </div>
+
+                    <!-- Technical Assessment -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>💻</span> Technical Assessment
+                        </h3>
+                        ${candidate.tech_questions ? `
+                        <div class="mb-4">
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Questions:</p>
+                            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded">${candidate.tech_questions}</p>
+                        </div>` : ''}
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Answers:</p>
+                            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded">${candidate.tech_answers}</p>
+                        </div>
+                    </div>
+
+                    <!-- Behavioral Assessment -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>💬</span> Behavioral Assessment
+                        </h3>
+                        ${candidate.behavioral_questions ? `
+                        <div class="mb-4">
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Questions:</p>
+                            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded">${candidate.behavioral_questions}</p>
+                        </div>` : ''}
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Answers:</p>
+                            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded">${candidate.behavioral_answers}</p>
+                        </div>
+                    </div>
+
+                    <!-- Practical Test -->
+                    <div class="bg-white rounded-lg p-6 shadow">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>🧪</span> Practical Test
+                        </h3>
+                        ${candidate.task_description ? `
+                        <div class="mb-4">
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Task:</p>
+                            <p class="text-sm text-gray-600 bg-gray-50 p-3 rounded">${candidate.task_description}</p>
+                        </div>` : ''}
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700 mb-2">Candidate's Solution:</p>
+                            <div class="syntax-highlight text-xs">${candidate.candidate_answer.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</div>
+                        </div>
+                    </div>
+
+                    <!-- AI Analysis -->
+                    <div class="bg-gradient-to-r from-purple-50 to-blue-50 rounded-lg p-6 border-2 border-purple-200">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <span>🤖</span> AI Analysis Summary
+                        </h3>
+                        <div class="space-y-2 text-sm">
+                            <p><span class="font-semibold">Overall Assessment:</span> ${candidate.scores.recommendation}</p>
+                            <p><span class="font-semibold">Composite Score:</span> ${candidate.scores.compositeScore}/100</p>
+                            <p class="text-gray-700">
+                                ${candidate.scores.compositeScore >= 85 ? 'Exceptional candidate with strong technical and behavioral skills. Highly recommended for immediate hiring.' :
+                                  candidate.scores.compositeScore >= 70 ? 'Strong candidate with good overall performance. Recommended for hiring with standard onboarding.' :
+                                  candidate.scores.compositeScore >= 55 ? 'Moderate candidate with some areas for improvement. Consider for positions with training opportunities.' :
+                                  'Candidate needs significant development. Consider alternative candidates or additional assessment.'}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('profile-content').innerHTML = profileHtml;
+            openModal('profileModal');
+        }
+
+        // Modal Functions
+        function openModal(modalId) {
+            document.getElementById(modalId).classList.add('active');
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).classList.remove('active');
+            
+            // Reset import modal
+            if (modalId === 'importModal') {
+                document.getElementById('import-progress').classList.add('hidden');
+                document.getElementById('import-result').classList.add('hidden');
+                document.getElementById('file-input').value = '';
+            }
+        }
+
+        // Tab Switching
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.add('hidden'));
+            document.querySelectorAll('[id^="tab-"]').forEach(el => {
+                el.classList.remove('tab-active');
+                el.classList.add('text-gray-600');
+            });
+            
+            document.getElementById('content-' + tabName).classList.remove('hidden');
+            const tabBtn = document.getElementById('tab-' + tabName);
+            tabBtn.classList.add('tab-active');
+            tabBtn.classList.remove('text-gray-600');
+        }
+
+        // Add Candidate
+        document.getElementById('candidateForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const candidate = {
+                id: Date.now(),
+                created_at: new Date().toISOString()
+            };
+            
+            formData.forEach((value, key) => {
+                candidate[key] = value;
+            });
+            
+            candidate.scores = calculateAIScores(candidate);
+            candidates.push(candidate);
+            
+            e.target.reset();
+            closeModal('candidateModal');
+            updateDashboard();
+            updateCandidatesTable();
+            
+            alert('✅ Candidate added and AI scored successfully!');
+        });
+
+        // Add Job
+        document.getElementById('jobForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(e.target);
+            const job = {
+                id: Date.now(),
+                created_at: new Date().toISOString()
+            };
+            
+            formData.forEach((value, key) => {
+                job[key] = value;
+            });
+            
+            jobs.push(job);
+            
+            e.target.reset();
+            closeModal('jobModal');
+            updateDashboard();
+            updateJobsGrid();
+            updateJobSelect();
+            
+            alert('✅ Job position added successfully!');
+        });
+
+        // Update Dashboard
+        function updateDashboard() {
+            document.getElementById('stat-candidates').textContent = candidates.length;
+            document.getElementById('stat-jobs').textContent = jobs.length;
+            
+            const strongHires = candidates.filter(c => c.scores.compositeScore >= 85).length;
+            document.getElementById('stat-strong').textContent = strongHires;
+            
+            const avgScore = candidates.length > 0 
+                ? Math.round(candidates.reduce((sum, c) => sum + c.scores.compositeScore, 0) / candidates.length)
+                : 0;
+            document.getElementById('stat-avg').textContent = avgScore;
+            
+            // Top Candidates
+            const topCandidates = [...candidates]
+                .sort((a, b) => b.scores.compositeScore - a.scores.compositeScore)
+                .slice(0, 5);
+            
+            const topCandidatesHtml = topCandidates.map(c => {
+                const recColor = c.scores.recommendation === 'STRONG HIRE' ? 'bg-green-100 text-green-600' :
+                                c.scores.recommendation === 'HIRE' ? 'bg-blue-100 text-blue-600' :
+                                c.scores.recommendation === 'MAYBE' ? 'bg-yellow-100 text-yellow-600' :
+                                'bg-red-100 text-red-600';
+                
+                return `
+                    <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg hover:bg-gray-100 transition cursor-pointer" onclick="viewProfile(${c.id})">
+                        <div class="flex-1">
+                            <h3 class="font-semibold text-gray-900">${c.name}</h3>
+                            <p class="text-sm text-gray-600">${c.headline}</p>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="text-right">
+                                <p class="text-sm text-gray-600">Composite Score</p>
+                                <p class="text-2xl font-bold text-blue-600">${c.scores.compositeScore}</p>
+                            </div>
+                            <span class="px-4 py-2 rounded-lg font-semibold ${recColor}">${c.scores.recommendation}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('top-candidates').innerHTML = topCandidates.length > 0 
+                ? topCandidatesHtml 
+                : '<p class="text-gray-500 text-center py-8">No candidates yet. Add your first candidate!</p>';
+        }
+
+        // Update Candidates Table
+        function updateCandidatesTable() {
+            const html = candidates.map(c => {
+                const recColor = c.scores.recommendation === 'STRONG HIRE' ? 'bg-green-100 text-green-600' :
+                                c.scores.recommendation === 'HIRE' ? 'bg-blue-100 text-blue-600' :
+                                c.scores.recommendation === 'MAYBE' ? 'bg-yellow-100 text-yellow-600' :
+                                'bg-red-100 text-red-600';
+                
+                return `
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-6 py-4">
+                            <div class="font-semibold text-gray-900">${c.name}</div>
+                            <div class="text-sm text-gray-600">${c.email}</div>
+                        </td>
+                        <td class="px-6 py-4 text-gray-900">${c.years_experience} yrs</td>
+                        <td class="px-6 py-4">
+                            <div class="flex items-center gap-2">
+                                <div class="w-16 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="progress-bar h-full bg-blue-500" style="width: ${c.scores.techScore}%"></div>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-700">${c.scores.techScore}</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <div class="flex items-center gap-2">
+                                <div class="w-16 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="progress-bar h-full bg-purple-500" style="width: ${c.scores.behavioralScore}%"></div>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-700">${c.scores.behavioralScore}</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <div class="flex items-center gap-2">
+                                <div class="w-16 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="progress-bar h-full bg-green-500" style="width: ${c.scores.practicalScore}%"></div>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-700">${c.scores.practicalScore}</span>
+                            </div>
+                        </td>
+                        <td class="px-6 py-4">
+                            <span class="text-2xl font-bold text-blue-600">${c.scores.compositeScore}</span>
+                        </td>
+                        <td class="px-6 py-4">
+                            <span class="px-3 py-1 rounded-lg font-semibold text-sm ${recColor}">${c.scores.recommendation}</span>
+                        </td>
+                        <td class="px-6 py-4">
+                            <button onclick="viewProfile(${c.id})" class="px-4 py-2 bg-blue-600 text-white rounded-lg text-sm font-semibold hover:bg-blue-700 transition">
+                                👁️ View
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+            
+            document.getElementById('candidates-table').innerHTML = html || '<tr><td colspan="8" class="px-6 py-8 text-center text-gray-500">No candidates yet</td></tr>';
+        }
+
+        // Update Jobs Grid
+        function updateJobsGrid() {
+            const html = jobs.map(job => {
+                const priorityColor = job.priority === 'HIGH' ? 'bg-red-100 text-red-600' :
+                                     job.priority === 'MEDIUM' ? 'bg-yellow-100 text-yellow-600' :
+                                     'bg-green-100 text-green-600';
+                
+                return `
+                    <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-gray-900">${job.title}</h3>
+                            <span class="px-3 py-1 rounded-lg font-semibold text-xs ${priorityColor}">${job.priority}</span>
+                        </div>
+                        <div class="space-y-2 text-sm text-gray-600 mb-4">
+                            <p>📍 ${job.location || 'Remote'}</p>
+                            <p>💼 ${job.type}</p>
+                            <p>⏱️ ${job.min_experience}-${job.max_experience} years experience</p>
+                            <p>💰 ${parseInt(job.salary_min).toLocaleString()} - ${parseInt(job.salary_max).toLocaleString()}</p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200">
+                            <p class="text-xs text-gray-500 font-medium mb-2">Required Skills:</p>
+                            <div class="flex flex-wrap gap-2">
+                                ${job.required_skills.split(',').slice(0, 4).map(skill => 
+                                    `<span class="px-2 py-1 bg-blue-100 text-blue-600 rounded text-xs">${skill.trim()}</span>`
+                                ).join('')}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('jobs-grid').innerHTML = html || '<p class="text-gray-500 text-center py-8 col-span-3">No jobs posted yet. Add your first job position!</p>';
+        }
+
+        // Update Job Select
+        function updateJobSelect() {
+            const options = jobs.map(job => 
+                `<option value="${job.id}">${job.title} - ${job.location}</option>`
+            ).join('');
+            
+            document.getElementById('job-select').innerHTML = 
+                '<option value="">-- Select Job --</option>' + options;
+        }
+
+        // Show Job Matches
+        function showJobMatches() {
+            const jobId = document.getElementById('job-select').value;
+            if (!jobId) {
+                document.getElementById('job-matches').innerHTML = '';
+                return;
+            }
+            
+            const job = jobs.find(j => j.id == jobId);
+            const matches = candidates.map(c => ({
+                ...c,
+                matchScore: matchCandidateToJob(c, job)
+            })).sort((a, b) => b.matchScore - a.matchScore);
+            
+            const html = `
+                <div class="bg-white rounded-xl shadow-md p-6">
+                    <h2 class="text-xl font-bold text-gray-900 mb-2">🎯 Best Matches for ${job.title}</h2>
+                    <p class="text-gray-600 mb-6">Showing top candidates ranked by AI matching algorithm</p>
+                    
+                    <div class="space-y-4">
+                        ${matches.map((c, index) => {
+                            const matchColor = c.matchScore >= 80 ? 'bg-green-500' :
+                                              c.matchScore >= 60 ? 'bg-blue-500' :
+                                              c.matchScore >= 40 ? 'bg-yellow-500' : 'bg-red-500';
+                            
+                            const recColor = c.scores.recommendation === 'STRONG HIRE' ? 'bg-green-100 text-green-600' :
+                                            c.scores.recommendation === 'HIRE' ? 'bg-blue-100 text-blue-600' :
+                                            c.scores.recommendation === 'MAYBE' ? 'bg-yellow-100 text-yellow-600' :
+                                            'bg-red-100 text-red-600';
+                            
+                            return `
+                                <div class="border border-gray-200 rounded-lg p-6 hover:border-blue-300 transition cursor-pointer" onclick="viewProfile(${c.id})">
+                                    <div class="flex items-center justify-between mb-4">
+                                        <div class="flex items-center gap-4">
+                                            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-purple-500 rounded-full flex items-center justify-center text-white font-bold text-lg">
+                                                ${index + 1}
+                                            </div>
+                                            <div>
+                                                <h3 class="text-lg font-bold text-gray-900">${c.name}</h3>
+                                                <p class="text-sm text-gray-600">${c.headline}</p>
+                                                <p class="text-xs text-gray-500 mt-1">${c.years_experience} years experience • ${c.email}</p>
+                                            </div>
+                                        </div>
+                                        <span class="px-4 py-2 rounded-lg font-semibold ${recColor}">${c.scores.recommendation}</span>
+                                    </div>
+                                    
+                                    <div class="grid grid-cols-5 gap-4 mb-4">
+                                        <div>
+                                            <p class="text-xs text-gray-500 mb-1">Match Score</p>
+                                            <div class="flex items-center gap-2">
+                                                <div class="flex-1 h-2 bg-gray-200 rounded-full overflow-hidden">
+                                                    <div class="h-full ${matchColor} transition-all" style="width: ${c.matchScore}%"></div>
+                                                </div>
+                                                <span class="text-lg font-bold text-gray-900">${c.matchScore}</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 mb-1">Tech Score</p>
+                                            <p class="text-lg font-bold text-blue-600">${c.scores.techScore}</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 mb-1">Behavioral</p>
+                                            <p class="text-lg font-bold text-purple-600">${c.scores.behavioralScore}</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 mb-1">Practical</p>
+                                            <p class="text-lg font-bold text-green-600">${c.scores.practicalScore}</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs text-gray-500 mb-1">Composite</p>
+                                            <p class="text-lg font-bold text-gray-900">${c.scores.compositeScore}</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="grid grid-cols-2 gap-4 text-sm">
+                                        <div>
+                                            <p class="text-gray-600 mb-1"><strong>Skills:</strong></p>
+                                            <div class="flex flex-wrap gap-1">
+                                                ${c.skills.split(',').slice(0, 5).map(skill => 
+                                                    `<span class="px-2 py-1 bg-gray-100 text-gray-700 rounded text-xs">${skill.trim()}</span>`
+                                                ).join('')}
+                                            </div>
+                                        </div>
+                                        <div class="text-right">
+                                            <p class="text-gray-600"><strong>Expected Salary:</strong></p>
+                                            <p class="text-lg font-bold text-gray-900">${parseInt(c.expected_salary_usd).toLocaleString()}</p>
+                                            <p class="text-xs text-gray-500">Range: ${parseInt(job.salary_min).toLocaleString()} - ${parseInt(job.salary_max).toLocaleString()}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('job-matches').innerHTML = html;
+        }
+
+        // Initialize
+        setupImport();
+        updateDashboard();
+        updateCandidatesTable();
+        updateJobsGrid();
+        updateJobSelect();
+    </script>
+</body>
+</html>
